@@ -42,6 +42,17 @@ const PROJECTS = [
     github: "https://github.com/allenmoronivillegas-glitch/eventease",
     demo: "",
     apk: ""
+  },
+  {
+    name: "eBHealth",
+    type: "Web-based patient records and health center management system",
+    description: "A web-based patient records management and health center management system developed as part of our System Integration and Architecture project. It supports patient records management, medicine inventory, and reporting, and was deployed at Camanchiles Barangay Health Center on December 21, 2026.",
+    image: "",
+    tech: ["PHP", "Apache", "Docker", "Supabase PostgreSQL", "PDO PostgreSQL"],
+    status: "Deployed December 21, 2026",
+    github: "https://github.com/allenmoronivillegas-glitch/eBHealth",
+    demo: "https://ebhealth.onrender.com",
+    apk: ""
   }
 ];
 
@@ -86,5 +97,17 @@ const ACHIEVEMENTS = [
     date: "September 15, 2026",
     link: "https://www.openlearning.com/redirects/ol_notification/?notification_id=28514833&event_type=issued_you_a_certificate&source_id=6aa947a3b6d7f312426848d0&medium=email&cohort=mapua-university/courses/introduction-to-ai-literacy-and-responsible-use/cohorts/classof2026",
     linkLabel: "View Certificate"
+  },
+  {
+    type: "certificate",
+    badge: "",
+    image: "images/ebhealth-deployment-certificate.png",
+    imageAlt: "Certificate of System Deployment awarded to Allen Moroni Villegas for the eBHealth deployment on December 21, 2026",
+    title: "Certificate of System Deployment",
+    description: "Awarded to Allen Moroni Villegas for deploying eBHealth at Camanchiles Barangay Health Center. Issued by Mariano De Jose Jr., RN, Nurse II – Nurse Deployment Program (NDP).",
+    date: "December 21, 2026",
+    link: "",
+    linkLabel: "Download full-resolution certificate",
+    download: true
   }
 ];
