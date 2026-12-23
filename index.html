@@ -10,21 +10,22 @@
 :root{--bg:#000;--bg2:#0c0c0c;--ink:#f5f5f5;--muted:#a8a8a8;--line:rgba(255,255,255,.12);--v:#ffb020;--p:#ffd166;--c:#ff8a3d;
 --d:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--b:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px);background:var(--bg)}
+html{scroll-behavior:smooth;scroll-padding-top:calc(88px + env(safe-area-inset-top,0px));background:var(--bg)}
 *,*::before,*::after{box-sizing:inherit}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 var(--b);overflow-x:hidden;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--c);outline-offset:3px;border-radius:6px}
-.wrap{max-width:1100px;margin:0 auto;padding:0 24px;position:relative}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 24px;position:relative}
 #bar{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--v),var(--p),var(--c));z-index:30}
-header{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:20;padding:14px 0}
+header{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:20;padding:14px 0;background:rgba(0,0,0,.97);box-shadow:0 8px 28px rgba(0,0,0,.45)}
 header .wrap{display:flex;justify-content:space-between;align-items:center}
 .logo{font:800 1.2rem var(--d);text-decoration:none}
-header nav{display:flex;gap:6px;background:rgba(0,0,0,.7);backdrop-filter:blur(12px);border:1px solid var(--line);padding:6px;border-radius:999px;font-size:.92rem;font-weight:500}
+header nav{display:flex;gap:6px;background:#050505;border:1px solid var(--line);padding:6px;border-radius:999px;font-size:.92rem;font-weight:500}
 header nav a{text-decoration:none;padding:7px 15px;border-radius:999px;color:var(--muted);transition:background .2s,color .2s}
 header nav a:hover{background:rgba(255,255,255,.1);color:var(--ink)}
 header nav a.active{background:rgba(255,176,32,.13);color:var(--p);box-shadow:inset 0 0 0 1px rgba(255,176,32,.2)}
-@media(max-width:620px){header nav a:nth-child(-n+4){display:none}}
+header .nav-toggle{display:none;background:rgba(0,0,0,.7);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:9px 12px;font:700 .9rem var(--b)}
+@media(max-width:900px){header .nav-toggle{display:block}header nav{display:none;position:absolute;top:calc(100% + 4px);right:24px;left:24px;flex-direction:column;border-radius:16px;padding:8px}header nav.is-open{display:flex}header nav a{display:block;padding:10px 14px}}
 .hero{min-height:88vh;min-height:88svh;display:flex;align-items:center;position:relative;overflow:hidden;padding:110px 0 70px;--mx:50%;--my:40%}
 .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(520px circle at var(--mx) var(--my),rgba(255,176,32,.2),transparent 70%)}
 .blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.28;animation:float 14s ease-in-out infinite}
@@ -34,8 +35,8 @@ header nav a.active{background:rgba(255,176,32,.13);color:var(--p);box-shadow:in
 .hi{display:inline-flex;gap:10px;align-items:center;border:1px solid var(--line);border-radius:999px;padding:6px 16px 6px 12px;font-size:.9rem;color:var(--muted);margin-bottom:26px;background:rgba(255,255,255,.04)}
 .live{width:9px;height:9px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:ping 1.8s infinite}
 @keyframes ping{to{box-shadow:0 0 0 12px rgba(74,222,128,0)}}
-h1{font:800 clamp(2.4rem,7vw,4.8rem)/.95 var(--d);letter-spacing:-.035em;margin:0 0 26px}
-h1 .ln{display:block;overflow:hidden;padding-bottom:.08em}
+h1{font:800 clamp(2.4rem,7vw,4.8rem)/1.05 var(--d);letter-spacing:-.035em;margin:0 0 26px}
+h1 .ln{display:block;overflow:hidden;padding-bottom:.14em}
 h1 .ch{display:inline-block;transform:translateY(105%) rotate(6deg);animation:up .9s cubic-bezier(.2,.9,.2,1) forwards}
 h1 .ln:last-child{background:none;color:var(--p);animation:none}
 h1 .ln:last-child .ch{color:var(--p)}
@@ -46,6 +47,9 @@ h1 .ln:last-child .ch{color:var(--p)}
 @keyframes blink{50%{opacity:0}}
 .lead{font-size:1rem;max-width:36em;color:var(--muted);margin:0 0 32px}
 .btns{display:flex;gap:14px;flex-wrap:wrap}
+#hero .btns>a:nth-child(-n+3){order:1}
+#hero .btns::after{content:"";flex:0 0 100%;order:2}
+#hero .btns>a:nth-child(n+4){order:3}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;font-size:.95rem;border-radius:14px;font-weight:700;text-decoration:none;transition:transform .2s,box-shadow .2s;border:1px solid var(--line)}
 .btn:hover{transform:translateY(-3px)}
 .btn.p{background:linear-gradient(120deg,var(--v),var(--p));color:#000;border-color:transparent;box-shadow:0 12px 34px -10px var(--p)}
@@ -76,7 +80,7 @@ h2{font:800 clamp(1.6rem,3.4vw,2.3rem)/1.15 var(--d);letter-spacing:-.025em;marg
 .job h3{font:800 1.2rem var(--d);margin:0 0 4px}
 .when{color:var(--c);font-weight:700;font-size:.92rem;margin:0 0 16px}
 .job ul{margin:0;padding-left:1.1em}.job li{margin-bottom:7px;color:#d6d6d6}
-.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px;perspective:900px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:24px;perspective:900px}
 /* Keep project cards equal-height within each grid row. */
 .cols.prj{align-items:stretch;grid-auto-rows:minmax(0,1fr)}
 .card{padding:28px;border-radius:20px;background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.02));border:1px solid var(--line);transition:transform .15s ease-out,border-color .3s;transform-style:preserve-3d}
@@ -133,7 +137,12 @@ form button:hover{transform:translateY(-2px);box-shadow:0 10px 26px -10px var(--
 .shot{aspect-ratio:16/10;border-radius:14px;border:1px dashed var(--line);background:radial-gradient(circle at 30% 20%,rgba(255,176,32,.14),transparent 60%),#0a0a0a;display:grid;place-items:center;text-align:center;color:var(--muted);font-size:.85rem;overflow:hidden}
 .shot svg{width:30px;height:30px;fill:none;stroke:var(--v);stroke-width:1.6;display:block;margin:0 auto 6px}
 .shot img{width:100%;height:100%;object-fit:cover;display:block}
-.pt{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.shot.banner{aspect-ratio:16/9}
+.shot.banner img{object-fit:contain}
+.pt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,55%);grid-template-rows:auto auto;align-items:start;column-gap:10px;row-gap:4px;min-width:0}
+.pt h3{grid-column:1;grid-row:1;min-width:0;overflow-wrap:anywhere}
+.pt .tag{grid-column:2;grid-row:1;justify-self:end;max-width:100%;white-space:normal;overflow-wrap:anywhere;text-align:right}
+.pt .sm{grid-column:1/-1;grid-row:2;min-width:0;overflow-wrap:anywhere}
 .prj .card h3{margin:0}
 .sm{color:var(--muted);font-size:.85rem;margin:2px 0 0}
 .tag{flex:none;font-size:.78rem;font-weight:700;padding:4px 11px;border-radius:999px;border:1px solid var(--line);color:var(--v);white-space:nowrap}
@@ -142,7 +151,7 @@ form button:hover{transform:translateY(-2px);box-shadow:0 10px 26px -10px var(--
 .pl{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto}
 .pl a{font-size:.88rem;font-weight:600;text-decoration:none;padding:8px 14px;border-radius:10px;border:1px solid var(--line);transition:border-color .2s,transform .2s}
 .pl a:hover{border-color:var(--v);transform:translateY(-2px)}
-.ach{display:flex;flex-direction:column;gap:8px}
+.ach{display:flex;flex-direction:column;gap:8px;height:100%}
 .ach.ph{border-style:dashed}
 .ach .dt{color:var(--v);font-weight:700;font-size:.85rem}
 .ach .cat{color:var(--muted);font-size:.8rem}
@@ -153,10 +162,16 @@ form button:hover{transform:translateY(-2px);box-shadow:0 10px 26px -10px var(--
 .bdg{width:112px;height:112px;border-radius:50%;margin:4px auto 6px;display:grid;place-items:center;text-align:center;color:var(--muted);font-size:.74rem;font-weight:600;line-height:1.25;border:2px dashed rgba(255,176,32,.55);background:radial-gradient(circle at 35% 25%,rgba(255,176,32,.2),transparent 65%),#0a0a0a;overflow:hidden;animation:bdgp 3.2s ease-in-out infinite}
 .bdg svg{width:30px;height:30px;fill:none;stroke:var(--v);stroke-width:1.6;display:block;margin:0 auto 4px}
 .bdg img{width:100%;height:100%;object-fit:cover;display:block}
+.bdg.contain img{object-fit:contain}
 .bdg.has{border-style:solid;animation:none}
 @keyframes bdgp{50%{box-shadow:0 0 0 8px rgba(255,176,32,.08)}}
 .ach .cert{aspect-ratio:4/3;margin-bottom:4px}
+.ach .cert img{height:100%;object-fit:contain;background:#0a0a0a}
+.ach .cert.natural{aspect-ratio:auto;height:auto}
+.ach .cert.natural img{width:100%;height:auto;object-fit:contain}
 .ach .shot.has{border-style:solid}
+#ach-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:1fr;gap:24px}
+@media(max-width:620px){#ach-grid{grid-template-columns:1fr;grid-auto-rows:auto}}
 .lk{font-size:.85rem;color:var(--muted);border:1px dashed var(--line);border-radius:10px;padding:7px 12px;align-self:flex-start}
 .note.ok{color:#4ade80}.note.err{color:#ff8f8f}.note a{color:inherit;font-weight:700}
 footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--muted);font-size:.9rem;text-align:center}
@@ -179,7 +194,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--muted);f
 <body>
 <div id="bar"></div>
 <header><div class="wrap"><a class="logo" href="#top">AV.</a>
-<nav aria-label="Main"><a href="#work">Experience</a><a href="#projects">Projects</a><a href="#toolkit">Toolkit</a><a href="#achievements">Achievements</a><a href="https://github.com/allenmoronivillegas-glitch" target="_blank" rel="noopener">GitHub</a><a href="#contact">Contact</a></nav></div></header>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button><nav id="main-nav" aria-label="Main"><a href="#top">Home</a><a href="#va">Virtual Assistant</a><a href="#software">Software Development</a><a href="#projects">Projects</a><a href="#toolkit">Toolkit</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a><a href="https://github.com/allenmoronivillegas-glitch" target="_blank" rel="noopener">GitHub</a></nav></div></header>
 
 <main id="top">
 <div class="hero" id="hero">
@@ -190,7 +205,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--muted);f
 <h1 aria-label="Hi, I’m Allen Moroni Villegas"><span class="ln" data-t="Hi, I’m Allen"></span><span class="ln" data-t="Moroni Villegas."></span></h1>
 <div class="role" aria-live="off"><span id="role"></span><i></i></div>
 <p class="lead">Third-year undergraduate with 3+ years of experience supporting US clients remotely in lead generation, data research, and e-commerce operations. Skilled in verifying data, managing order workflows, and using digital tools to keep work accurate and organized. Currently seeking part-time work-from-home opportunities.</p>
-<div class="btns"><a class="btn p" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=allenmoronivillegas%40gmail.com" target="_blank" rel="noopener">Hire me</a><a class="btn" href="#work">See my experience</a><a class="btn" href="https://github.com/allenmoronivillegas-glitch" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a><a class="btn" href="resume.pdf" download="Allen-Moroni-T-Villegas-Resume.pdf">Download Resume</a></div>
+<div class="btns"><a class="btn p" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=allenmoronivillegas%40gmail.com" target="_blank" rel="noopener">Hire me</a><a class="btn" href="#va">Explore Virtual Assistant Services</a><a class="btn" href="#projects">Explore Software Development Projects</a><a class="btn" href="https://github.com/allenmoronivillegas-glitch" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a><a class="btn" href="resume.pdf" download="Allen-Moroni-T-Villegas-Resume.pdf">Download Resume</a></div>
 </div></div>
 
 <div class="mq" aria-hidden="true"><div class="track" id="track"></div></div>
@@ -204,8 +219,16 @@ footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--muted);f
 <div class="stat"><b data-n="8">0</b><span>research and scraping tools</span></div>
 </div></div></section>
 
-<section id="work" style="padding-top:24px"><div class="wrap">
-<div class="rv"><h2>Experience</h2><p class="sub">Three remote roles, newest first. Each one runs on accurate records and clear teamwork.</p></div>
+<section id="va" style="padding-top:24px"><div class="wrap">
+<div class="rv"><h2>Virtual Assistant &amp; Remote Operations</h2><p class="sub">Remote client support across e-commerce operations, lead research, prospect verification, and organized business data.</p></div>
+<div class="cols" style="margin-bottom:24px">
+<article class="card"><h3>E-commerce Operations</h3><p class="pd">Manage high-volume customer orders, shipment tracking, order updates, and accurate fulfillment records.</p><div class="chips"><span>200+ orders daily</span><span>Amazon Seller Central</span><span>Amazon Vendor Central</span><span>Veeqo</span><span>Easyship</span></div></article>
+<article class="card"><h3>Lead Generation &amp; Data Research</h3><p class="pd">Research target companies and verify prospects, contacts, business details, and social profiles.</p><div class="chips"><span>LinkedIn Sales Navigator</span><span>Apollo</span><span>RocketReach</span><span>Octoparse</span><span>Instant Data Scraper</span></div></article>
+<article class="card"><h3>Data Entry &amp; Verification</h3><p class="pd">Maintain accurate lead, customer, and order records with careful data checks.</p><div class="chips"><span>Microsoft Excel</span><span>Google Sheets</span></div></article>
+<article class="card"><h3>Administrative Support</h3><p class="pd">Support international remote client workflows with organized records and clear communication.</p><div class="chips"><span>Google Workspace</span><span>Microsoft Office</span><span>Slack</span></div></article>
+<article class="card"><h3>Order Processing</h3><p class="pd">Process customer orders, track shipments, handle order updates, and support timely fulfillment.</p><div class="chips"><span>Amazon Seller Central</span><span>Amazon Vendor Central</span><span>Veeqo</span><span>Easyship</span></div></article>
+</div>
+<div class="rv"><h2>Remote Work Experience</h2><p class="sub">Verified client roles and responsibilities.</p></div>
 <div class="tl" id="tl"><div class="fill" id="fill"></div>
 <article class="job rv"><h3>Order Processor</h3><p class="when">Pawblefy / Marblefy (client) · Remote · Dec 2024 to Aug 2026</p>
 <ul><li>Processed and managed 200+ customer orders daily in Amazon Seller Central.</li><li>Kept accurate order records in Google Sheets and Excel.</li><li>Tracked shipments, handled order updates and kept fulfillment on time.</li><li>Worked with the team to resolve order issues and improve the workflow.</li></ul></article>
@@ -221,14 +244,16 @@ footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--muted);f
      Put project screenshots in images/projects/ and set
      image: "images/projects/hopegive.png" in site-data.js.
      ================================================================== -->
+<section id="software" style="padding-top:24px"><div class="wrap rv"><h2>Software Development</h2><p class="sub">Academic and personal development projects, with technologies based on the existing project records.</p><div class="cols"><div class="card"><h3>Web Development</h3><div class="chips"><span>PHP</span><span>HTML</span><span>CSS</span></div></div><div class="card"><h3>Mobile Development</h3><div class="chips"><span>Dart</span><span>Flutter</span><span>Kotlin</span><span>Java</span></div></div><div class="card"><h3>Backend &amp; Database</h3><div class="chips"><span>Firebase</span><span>Apache</span><span>Docker</span><span>Supabase</span><span>PostgreSQL</span><span>PDO PostgreSQL</span></div></div><div class="card"><h3>UI/UX Design</h3><div class="chips"><span>Canva</span><span>Mobile UI/UX</span></div></div><div class="card"><h3>AI Development Tools</h3><div class="chips"><span>ChatGPT</span><span>Gemini</span><span>Claude</span><span>Grok</span><span>Antigravity</span><span>Codex</span><span>GitHub Copilot</span><span>Goose</span><span>Qwen</span></div></div></div></div></section>
+
 <section id="projects" style="padding-top:24px"><div class="wrap rv">
-<h2>Projects</h2><p class="sub">Applications I'm building. Details, screenshots and links are added as each one is ready.</p>
+<h2>Selected Projects</h2><p class="sub">eBHealth, EventEase, and HopeGive, with their existing descriptions, screenshots, repositories, and demo links.</p>
 <!-- PROJECT CARDS APPEAR HERE (generated from site-data.js) -->
 <div class="cols prj" id="projects-grid"></div>
 </div></section>
 
 <section id="toolkit" style="padding-top:24px"><div class="wrap rv">
-<h2>Toolkit</h2><p class="sub">Tools I use daily, and the languages I'm building with.</p>
+<h2>Toolkit</h2><p class="sub">Work tools and development technologies used across both tracks.</p>
 <div class="cols">
 <div class="card"><h3>Research and scraping</h3><div class="chips"><span>LinkedIn Sales Navigator</span><span>Apollo</span><span>RocketReach</span><span>Octoparse</span><span>Instant Data Scraper</span></div></div>
 <div class="card"><h3>E-commerce</h3><div class="chips"><span>Amazon Seller Central</span><span>Amazon Vendor Central</span><span>Veeqo</span><span>Easyship</span></div></div>
@@ -281,7 +306,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--muted);f
    cards anyway so the page is never empty. Upload site-data.js to your repo to edit them. */
 (function(){var w=window,p={type:"details",badge:"",image:"",title:"",description:"",date:"",link:"",linkLabel:""};
 if(typeof PROJECTS==="undefined"){console.warn("site-data.js not found - using placeholders. Upload it next to index.html.");
-w.PROJECTS=[{name:"HopeGive App",type:"Android / mobile application",description:"HopeGive is a mobile giving app project that presents fundraising campaigns for community causes. Its interface highlights initiatives such as tree planting and school supplies for students, with campaign details, progress indicators, and amounts raised.",image:"images/hopegive-app.webp",tech:["Android"],status:"",github:"",demo:""},{name:"Future Project",type:"Your next application",description:"",image:"",tech:[],status:"",github:"",demo:""}]}
+w.PROJECTS=[{name:"HopeGive App",type:"Android / mobile application",description:"HopeGive is a mobile giving app project that presents fundraising campaigns for community causes. Its interface highlights initiatives such as tree planting and school supplies for students, with campaign details, progress indicators, and amounts raised.",image:"images/hopegive-banner.png",imageAlt:"HopeGive mobile giving application banner",imageMode:"banner",tech:["Android"],status:"",github:"",demo:""},{name:"Future Project",type:"Your next application",description:"",image:"",tech:[],status:"",github:"",demo:""}]}
 if(typeof ACHIEVEMENTS==="undefined"){w.ACHIEVEMENTS=[Object.assign({},p,{type:"badge"}),Object.assign({},p,{type:"badge"}),Object.assign({},p,{type:"certificate"}),Object.assign({},p,{type:"certificate"}),Object.assign({},p),Object.assign({},p)]}
 if(typeof EMAILJS_CONFIG==="undefined"){w.EMAILJS_CONFIG={publicKey:"HZKiXCtLuEoypVADK",serviceId:"service_m4j3e2f",templateId:"template_wa9pj6d"}}
 })();
@@ -306,6 +331,7 @@ function lnk(l,u,pri){var a=h("a",null,l);a.href=u;a.target="_blank";a.rel="noop
 var pg=document.getElementById("projects-grid");
 PROJECTS.forEach(function(p,index){
 var c=h("article","card prj-card"),flip=h("div","prj-flip-inner"),front=h("div","prj-face prj-front"),back=h("div","prj-face prj-back"),sh=h("div","shot");
+if(p.imageMode==="banner")sh.classList.add("banner");
 c.style.setProperty("--reveal-delay",(index%3)*90+"ms");
 c.tabIndex=0;c.setAttribute("role","button");c.setAttribute("aria-pressed","false");
 c.setAttribute("aria-label","Flip "+p.name+" card to view project links");
@@ -319,32 +345,35 @@ function flipCard(){
 }
 c.addEventListener("click",function(ev){if(ev.target.closest("a,button"))return;flipCard()});
 c.addEventListener("keydown",function(ev){if(ev.target!==c)return;if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();flipCard()}});
-if(p.image){var im=h("img");im.src=p.image;im.alt=p.name+" screenshot";im.loading="lazy";sh.appendChild(im)}
+if(p.image){var im=h("img");im.src=p.image;im.alt=p.imageAlt||p.name+" screenshot";im.loading="lazy";sh.appendChild(im)}
 else{sh.innerHTML='<div><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>Screenshot coming soon</div>'}
-var top=h("div","pt"),L=h("div"),st=h("span","tag"+(p.status?"":" mu"),p.status||"Status to be added");
-L.appendChild(h("h3",null,p.name));if(p.type)L.appendChild(h("p","sm",p.type));
-top.appendChild(L);top.appendChild(st);
+var top=h("div","pt"),st=h("span","tag"+(p.status?"":" mu"),p.status||"Status to be added");
+top.appendChild(h("h3",null,p.name));top.appendChild(st);if(p.type)top.appendChild(h("p","sm",p.type));
 front.appendChild(sh);front.appendChild(top);
 front.appendChild(h("p","pd"+(p.description?"":" mu"),p.description||"Short description coming soon."));
 var ch=h("div","chips");
 if(p.tech&&p.tech.length)p.tech.forEach(function(t){ch.appendChild(h("span",null,t))});else ch.appendChild(h("span",null,"Technologies to be added"));
 front.appendChild(ch);
-var action=h("span","project-action");action.innerHTML='<span>Click to view demo & APK options</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8 3l5 5-5 5"/></svg>';front.appendChild(action);
+var action=h("span","project-action");action.innerHTML='<span>Click to view project links</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8 3l5 5-5 5"/></svg>';front.appendChild(action);
 
 back.appendChild(h("span","project-back-kicker","Project links"));
 back.appendChild(h("h3",null,p.name));
-back.appendChild(h("p","pd","Choose a link to explore the project or download its APK."));
+back.appendChild(h("p","pd",p.linksDescription||"Explore the available project resources."));
 var actions=h("div","project-links");
 function projectLink(label,url){
- if(url){var a=lnk(label,url);a.className="project-link";if(label==="Download APK")a.setAttribute("download","");return a}
- var placeholder=h("span","project-link disabled",label);
- placeholder.setAttribute("aria-disabled","true");
- placeholder.title="Add a URL for this project in site-data.js to enable this button";
- return placeholder;
+ if(!url)return null;
+ var a=lnk(label,url);a.className="project-link";
+ if(label==="Download APK")a.setAttribute("download","");
+ return a;
 }
-actions.appendChild(projectLink("Live Demo",p.demo||""));
-actions.appendChild(projectLink("Download APK",p.apk||""));
-if(p.github)actions.appendChild(projectLink("GitHub Repository",p.github));
+if(Array.isArray(p.projectLinks)){
+ p.projectLinks.forEach(function(link){var item=projectLink(link.label,link.url);if(item)actions.appendChild(item)});
+}else{
+ [["Live Demo",p.demo],["Download APK",p.apk],["GitHub Repository",p.github]].forEach(function(link){
+  var item=projectLink(link[0],link[1]);if(item)actions.appendChild(item);
+ });
+}
+if(!actions.children.length)actions.appendChild(h("span","project-back-hint","Project links will be added when available."));
 back.appendChild(actions);
 back.appendChild(h("span","project-back-hint","Click the card to flip back"));
 flip.appendChild(front);flip.appendChild(back);c.appendChild(flip);
@@ -353,17 +382,17 @@ var ag=document.getElementById("ach-grid");
 var IC={badge:'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14l-1.5 7 5-3 5 3-1.5-7"/></svg>',cert:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M7 9h10M7 12.5h6"/><path d="M15 17l1.5 4 1.5-1.5 2 .5-1-3"/></svg>'};
 ACHIEVEMENTS.forEach(function(a){
 var t=a.type||"details",ph=!a.title&&!a.badge&&!a.image,c=h("article","card ach"+(ph?" ph":""));
-if(t==="badge"){var bd=h("div","bdg"+(a.badge?" has":""));
+if(t==="badge"){var bd=h("div","bdg"+(a.badge?" has":"")+(a.badgeMode==="contain"?" contain":""));
 if(a.badge){var im=h("img");im.src=a.badge;im.alt=(a.title||"Badge");im.loading="lazy";bd.appendChild(im)}
 else bd.innerHTML='<div>'+IC.badge+'Add Your<br>Badge</div>';c.appendChild(bd)}
-if(t==="certificate"){var ct=h("div","shot cert"+(a.image?" has":""));
-if(a.image){var im2=h("img");im2.src=a.image;im2.alt=(a.title||"Certificate");im2.loading="lazy";ct.appendChild(im2)}
+if(t==="certificate"){var ct=h("div","shot cert"+(a.image?" has":"")+(a.imageMode==="natural"?" natural":""));
+if(a.image){var im2=h("img");im2.src=a.image;im2.alt=(a.imageAlt||a.title||"Certificate");im2.loading="lazy";ct.appendChild(im2)}
 else ct.innerHTML='<div>'+IC.cert+'Add Your Certificate</div>';c.appendChild(ct)}
 if(a.date)c.appendChild(h("span","dt",a.date));
 c.appendChild(h("h3",null,a.title||(t==="details"?"Add Achievement Details":"Achievement title")));
 c.appendChild(h("p","ad"+(a.description?"":" mu"),a.description||"Short description goes here."));
+if(a.credentialId)c.appendChild(h("span","cat","Credential ID: "+a.credentialId));if(a.certificateId)c.appendChild(h("span","cat","Certificate ID: "+a.certificateId));
 if(a.link){var pl=h("div","pl");pl.appendChild(lnk(a.linkLabel||"Verify certificate",a.link));c.appendChild(pl)}
-else c.appendChild(h("span","lk","Verification link (optional)"));
 ag.appendChild(c)});
 var cf=document.getElementById("cf"),nt=document.getElementById("note"),btn=cf.querySelector('button[type="submit"]'),btnLabel=btn.textContent,sending=false;
 var EJ=EMAILJS_CONFIG,useEJ=[EJ.publicKey,EJ.serviceId,EJ.templateId].every(function(v){return v&&v.indexOf("YOUR_")!==0});
@@ -401,6 +430,13 @@ var io=("IntersectionObserver"in window&&!R)?new IntersectionObserver(function(e
 document.querySelectorAll(".prj-card").forEach(function(c){if(io)io.observe(c);else c.classList.add("in")});
 document.querySelectorAll(".rv").forEach(function(x){if(io)io.observe(x);else{x.classList.add("in");x.querySelectorAll("[data-n]").forEach(count)}});
 var bar=document.getElementById("bar"),fill=document.getElementById("fill"),tl=document.getElementById("tl");
+var navToggle=document.querySelector(".nav-toggle"),mainNav=document.getElementById("main-nav");
+function closeNav(restore){if(!navToggle)return;var wasOpen=mainNav.classList.contains("is-open");mainNav.classList.remove("is-open");navToggle.setAttribute("aria-expanded","false");if(restore&&wasOpen)navToggle.focus()}
+if(navToggle)navToggle.addEventListener("click",function(){var open=mainNav.classList.toggle("is-open");navToggle.setAttribute("aria-expanded",String(open));if(open)mainNav.querySelector("a").focus()});
+document.querySelectorAll('header nav a').forEach(function(a){a.addEventListener("click",closeNav)});
+addEventListener("keydown",function(e){if(e.key==="Escape")closeNav(true)});
+addEventListener("click",function(e){if(mainNav&&navToggle&&!mainNav.contains(e.target)&&!navToggle.contains(e.target))closeNav()});
+addEventListener("resize",function(){if(innerWidth>900)closeNav()});
 var navLinks=Array.prototype.slice.call(document.querySelectorAll('header nav a[href^="#"]'));
 var navSections=navLinks.map(function(a){return document.querySelector(a.getAttribute("href"))}).filter(Boolean);
 function updateActiveNav(){
@@ -469,7 +505,8 @@ addEventListener("scroll",sc,{passive:true});sc();
       /* Scroll-linked reveals for section headings, experience, projects, toolkit and credentials. */
       revealEach("main section .rv h2",{y:28,duration:.82,clip:true,start:"top 93%"});
       revealEach("main section .rv .sub",{y:18,duration:.68,start:"top 91%"});
-      revealEach("#work .job",{y:34,scale:.985,duration:.78,stagger:{count:3,step:.12}});
+      revealEach("#va .job",{y:34,scale:.985,duration:.78,stagger:{count:3,step:.12}});
+      revealEach("#va .cols > .card",{y:28,scale:.985,duration:.76,stagger:{count:3,step:.09}});
       revealEach(".stats .stat",{y:26,scale:.98,duration:.72,stagger:{count:4,step:.09}});
       revealEach("#projects-grid .prj-card",{y:38,scale:.975,duration:.86,stagger:{count:3,step:.14}});
       revealEach("#projects-grid .shot",{y:16,duration:.75});

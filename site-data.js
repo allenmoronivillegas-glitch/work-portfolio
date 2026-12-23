@@ -25,7 +25,9 @@ const PROJECTS = [
     name: "HopeGive App",
     type: "Android / mobile application",
     description: "HopeGive is a mobile giving app project that presents fundraising campaigns for community causes. Its interface highlights initiatives such as tree planting and school supplies for students, with campaign details, progress indicators, and amounts raised.",
-    image: "images/hopegive-app.webp",
+    image: "images/hopegive-banner.png",
+    imageAlt: "HopeGive mobile giving application promotional banner featuring its fundraising interface.",
+    imageMode: "banner",
     tech: ["Kotlin", "Android SDK", "Firebase Authentication", "Cloud Firestore", "Firebase Realtime Database", "Push Notifications", "Cloudinary"],
     status: "In Development",
     github: "https://github.com/allenmoronivillegas-glitch/UlamShare",
@@ -37,6 +39,8 @@ const PROJECTS = [
     type: "Flutter mobile app and web admin interface",
     description: "EventEase is an event management project with separate organizer and attendee experiences. It includes authentication, event creation and management workflows, and Firebase-backed data integration, with a companion web admin interface.",
     image: "images/eventease-dashboard-showcase.webp",
+    imageAlt: "EventEase event management banner showing the organizer dashboard and attendee mobile interface.",
+    imageMode: "banner",
     tech: ["Flutter", "Dart", "Firebase Authentication", "Cloud Firestore", "Firebase Realtime Database"],
     status: "In Development",
     github: "https://github.com/allenmoronivillegas-glitch/eventease",
@@ -47,12 +51,16 @@ const PROJECTS = [
     name: "eBHealth",
     type: "Web-based patient records and health center management system",
     description: "A web-based patient records management and health center management system developed as part of our System Integration and Architecture project. It supports patient records management, medicine inventory, and reporting, and was deployed at Camanchiles Barangay Health Center on December 21, 2026.",
-    image: "",
+    image: "images/ebhealth-banner.webp",
+    imageAlt: "eBHealth banner artwork with a desktop monitor mockup for the Barangay Health Center Management System",
+    imageMode: "banner",
     tech: ["PHP", "Apache", "Docker", "Supabase PostgreSQL", "PDO PostgreSQL"],
-    status: "Deployed December 21, 2026",
-    github: "https://github.com/allenmoronivillegas-glitch/eBHealth",
-    demo: "https://ebhealth.onrender.com",
-    apk: ""
+    status: "Deployed",
+    linksDescription: "The deployed system is for administrative use. View its deployment certificate or private source repository.",
+    projectLinks: [
+      { label: "View Deployment Certificate PDF", url: "images/Allen-Moroni-Villegas-eBHealth-System-Deployment-Certificate.pdf" },
+      { label: "Source Code (Private)", url: "https://github.com/allenmoronivillegas-glitch/eBHealth" }
+    ]
   }
 ];
 
@@ -69,8 +77,30 @@ const PROJECTS = [
    To remove one: delete its { ... } block. */
 const ACHIEVEMENTS = [
   {
+    type: "certificate",
+    badge: "",
+    image: "images/ai-literacy-responsible-use.webp",
+    imageAlt: "Certificate of completion for Introduction to AI Literacy and Responsible Use, issued November 27, 2023, to Allen Moroni Villegas.",
+    title: "Introduction to AI Literacy and Responsible Use",
+    description: "Completed approximately five hours of study under the National AI Strategy Roadmap through the Training on Artificial Intelligence for Public Administration, conducted by DAP, DICT, and NEDA.",
+    certificateId: "24020101525446",
+    date: "November 27, 2023"
+  },
+  {
+    type: "certificate",
+    badge: "",
+    image: "images/codecraft-expo-certificate.webp",
+    imageAlt: "CodeCraft Expo 2024 certificate of participation awarded to Allen Moroni Villegas on May 20, 2024.",
+    title: "CodeCraft Expo 2024 — Certificate of Participation",
+    description: "Recognized for active participation during CodeCraft Expo 2024, including presenting an innovative system and demonstrating creativity, collaboration, and technical skills.",
+    date: "May 20, 2024",
+    link: "https://docs.google.com/presentation/d/1Ahgq5_r7xPXvhyrOLk0CPQKWsTCh29-XaDObevVNLto/edit?slide=id.p1#slide=id.p1",
+    linkLabel: "View Presentation"
+  },
+  {
     type: "badge",
     badge: "images/ms-word-associate-badge.webp",
+    badgeMode: "contain",
     image: "",
     title: "Microsoft Office Specialist: Word Associate",
     description: "Microsoft Office Specialist badge for Word Associate in Microsoft 365 Apps.",
@@ -81,33 +111,38 @@ const ACHIEVEMENTS = [
   {
     type: "certificate",
     badge: "",
-    image: "images/codecraft-expo-2026.webp",
-    title: "CodeCraft Expo 2026 — Certificate of Participation",
-    description: "Recognized for active participation in CodeCraft Expo 2026, including presenting a developed system and showcasing creativity, collaboration, and technical skills.",
-    date: "May 28, 2026",
-    link: "https://docs.google.com/presentation/d/1Ahgq5_r7xPXvhyrOLk0CPQKWsTCh29-XaDObevVNLto/edit?slide=id.p1#slide=id.p1",
-    linkLabel: "View Certificate"
-  },
-  {
-    type: "certificate",
-    badge: "",
-    image: "images/ai-literacy-responsible-use.webp",
-    title: "Introduction to AI Literacy and Responsible Use",
-    description: "Completed a self-paced micro-credential course on AI literacy and responsible use, involving up to five hours of study and aligned with PQF Level 6 descriptors.",
-    date: "September 15, 2026",
-    link: "https://www.openlearning.com/redirects/ol_notification/?notification_id=28514833&event_type=issued_you_a_certificate&source_id=6aa947a3b6d7f312426848d0&medium=email&cohort=mapua-university/courses/introduction-to-ai-literacy-and-responsible-use/cohorts/classof2026",
-    linkLabel: "View Certificate"
-  },
-  {
-    type: "certificate",
-    badge: "",
     image: "images/ebhealth-deployment-certificate.png",
     imageAlt: "Certificate of System Deployment awarded to Allen Moroni Villegas for the eBHealth deployment on December 21, 2026",
     title: "Certificate of System Deployment",
     description: "Awarded to Allen Moroni Villegas for deploying eBHealth at Camanchiles Barangay Health Center. Issued by Mariano De Jose Jr., RN, Nurse II – Nurse Deployment Program (NDP).",
     date: "December 21, 2026",
-    link: "",
-    linkLabel: "Download full-resolution certificate",
-    download: true
+    link: "images/ebhealth-deployment-certificate.pdf",
+    linkLabel: "View Certificate PDF"
+  },
+  {
+    type: "certificate",
+    badge: "",
+    image: "images/work-smarter-with-ai-certificate.webp",
+    imageAlt: "Canva Design School Work smarter with AI certificate awarded to Allen Moroni Villegas.",
+    imageMode: "natural",
+    title: "Work smarter with AI",
+    description: "Completed the Canva Design School course, equivalent to 1 hour of training.",
+    credentialId: "3c0791",
+    date: "December 23, 2026",
+    link: "images/work-smarter-with-ai-certificate.pdf",
+    linkLabel: "View Certificate PDF"
+  },
+  {
+    type: "certificate",
+    badge: "",
+    image: "images/ai-skills-for-students-certificate.webp",
+    imageAlt: "Canva Design School AI skills for students certificate awarded to Allen Moroni Villegas.",
+    imageMode: "natural",
+    title: "AI skills for students",
+    description: "Completed the Canva Design School course, equivalent to 1 hour 30 minutes of training.",
+    credentialId: "7da880",
+    date: "December 23, 2026",
+    link: "images/ai-skills-for-students-certificate.pdf",
+    linkLabel: "View Certificate PDF"
   }
 ];

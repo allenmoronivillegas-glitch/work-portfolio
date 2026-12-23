@@ -32,5 +32,14 @@ Copy a block to add more, delete a block to remove one. Leave a field as `""` to
 
 Until all three values are replaced, the form keeps using the existing Web3Forms setup. Only the public key goes in the website. Never put a private key or SMTP password in these files.
 
+## Local preview (Windows + Node.js)
+
+- Run `start-preview.ps1` (or `.\start-preview.ps1`) from PowerShell to start a dependency-free local preview on `http://127.0.0.1:4173/` and open the Contact section.
+- Run `stop-preview.ps1` (or `.\stop-preview.ps1`) to stop the preview started by that script.
+- The preview uses Node.js built-in modules only; it does not modify project files.
+
+## Publish the reviewed changes (Windows)
+From the isolated review worktree, run `publish-reviewed-portfolio.ps1`. The script verifies the `origin` repository and that the worktree is based on the latest `origin/main`, stages only the reviewed portfolio files and named assets, runs `git diff --cached --check`, then asks you to type `PUSH` before committing and pushing to `main`. Other unstaged/untracked files are left out.
+
 ## Publish
-Commit and push to `main` (or upload the changed files on github.com > Add file > Upload files). The workflow redeploys automatically; check the Actions tab, then refresh https://allenmoronivillegas-glitch.github.io/work-portfolio/ (use Ctrl+F5).
+The GitHub Pages workflow redeploys automatically after a successful push; check the Actions tab, then refresh https://allenmoronivillegas-glitch.github.io/work-portfolio/ (use Ctrl+F5).
