@@ -22,6 +22,34 @@ const EMAILJS_CONFIG = {
    github / demo / apk: full links; leave demo or apk as "" until ready */
 const PROJECTS = [
   {
+    name: "eBHealth",
+    type: "Web-based patient records and health center management system",
+    description: "A web-based patient records management and health center management system developed as part of our System Integration and Architecture project. It supports patient records management, medicine inventory, and reporting, and was deployed at Camanchiles Barangay Health Center on December 21, 2026.",
+    image: "images/ebhealth-banner.webp",
+    imageAlt: "eBHealth banner artwork with a desktop monitor mockup for the Barangay Health Center Management System",
+    imageMode: "banner",
+    tech: ["PHP", "Apache", "Docker", "Supabase PostgreSQL", "PDO PostgreSQL"],
+    status: "Deployed",
+    linksDescription: "The deployed system is for administrative use. View its deployment certificate or private source repository.",
+    projectLinks: [
+      { label: "View Deployment Certificate PDF", url: "images/Allen-Moroni-Villegas-eBHealth-System-Deployment-Certificate.pdf" },
+      { label: "Source Code (Private)", url: "https://github.com/allenmoronivillegas-glitch/eBHealth" }
+    ]
+  },
+  {
+    name: "EventEase",
+    type: "Flutter mobile app and web admin interface",
+    description: "EventEase is an event management project with separate organizer and attendee experiences. It includes authentication, event creation and management workflows, and Firebase-backed data integration, with a companion web admin interface.",
+    image: "images/eventease-dashboard-showcase.webp",
+    imageAlt: "EventEase event management banner showing the organizer dashboard and attendee mobile interface.",
+    imageMode: "banner",
+    tech: ["Flutter", "Dart", "Firebase Authentication", "Cloud Firestore", "Firebase Realtime Database"],
+    status: "In Development",
+    github: "https://github.com/allenmoronivillegas-glitch/eventease",
+    demo: "",
+    apk: ""
+  },
+  {
     name: "HopeGive App",
     type: "Android / mobile application",
     description: "HopeGive is a mobile giving app project that presents fundraising campaigns for community causes. Its interface highlights initiatives such as tree planting and school supplies for students, with campaign details, progress indicators, and amounts raised.",
@@ -115,38 +143,10 @@ const PROJECTS = [
         description: "Presents a member-facing view of giving impact and donation totals. The screenshot shows the current no-donations state.",
         image: "images/hopegive-walkthrough/10-impact-report.webp?v=20261224-4",
         alt: "HopeGive impact report screen showing the no-donations empty state."
-      },
-      {
-    ]
-  },
-  {
-    name: "EventEase",
-    type: "Flutter mobile app and web admin interface",
-    description: "EventEase is an event management project with separate organizer and attendee experiences. It includes authentication, event creation and management workflows, and Firebase-backed data integration, with a companion web admin interface.",
-    image: "images/eventease-dashboard-showcase.webp",
-    imageAlt: "EventEase event management banner showing the organizer dashboard and attendee mobile interface.",
-    imageMode: "banner",
-    tech: ["Flutter", "Dart", "Firebase Authentication", "Cloud Firestore", "Firebase Realtime Database"],
-    status: "In Development",
-    github: "https://github.com/allenmoronivillegas-glitch/eventease",
-    demo: "",
-    apk: ""
-  },
-  {
-    name: "eBHealth",
-    type: "Web-based patient records and health center management system",
-    description: "A web-based patient records management and health center management system developed as part of our System Integration and Architecture project. It supports patient records management, medicine inventory, and reporting, and was deployed at Camanchiles Barangay Health Center on December 21, 2026.",
-    image: "images/ebhealth-banner.webp",
-    imageAlt: "eBHealth banner artwork with a desktop monitor mockup for the Barangay Health Center Management System",
-    imageMode: "banner",
-    tech: ["PHP", "Apache", "Docker", "Supabase PostgreSQL", "PDO PostgreSQL"],
-    status: "Deployed",
-    linksDescription: "The deployed system is for administrative use. View its deployment certificate or private source repository.",
-    projectLinks: [
-      { label: "View Deployment Certificate PDF", url: "images/Allen-Moroni-Villegas-eBHealth-System-Deployment-Certificate.pdf" },
-      { label: "Source Code (Private)", url: "https://github.com/allenmoronivillegas-glitch/eBHealth" }
+      }
     ]
   }
+
 ];
 
 /* ---- 3. Achievements (all placeholders until you add your own) ----
