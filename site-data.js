@@ -25,7 +25,7 @@ const PROJECTS = [
     name: "HopeGive App",
     type: "Android / mobile application",
     description: "HopeGive is a mobile giving app project that presents fundraising campaigns for community causes. Its interface highlights initiatives such as tree planting and school supplies for students, with campaign details, progress indicators, and amounts raised.",
-    image: "images/hopegive-banner.png",
+    image: "images/hopegive-banner.png?v=20261224-4",
     imageAlt: "HopeGive mobile giving application promotional banner featuring its fundraising interface.",
     imageMode: "banner",
     tech: ["Kotlin", "Android SDK", "Firebase Authentication", "Cloud Firestore", "Firebase Realtime Database", "Push Notifications", "Cloudinary"],
@@ -41,7 +41,7 @@ const PROJECTS = [
         phase: "Getting started",
         title: "App Launch",
         description: "Introduces HopeGive’s visual identity and its purpose as a community-focused mobile giving platform.",
-        image: "images/hopegive-walkthrough/01-app-splash.webp",
+        image: "images/hopegive-walkthrough/01-app-splash.webp?v=20261224-4",
         alt: "HopeGive mobile application splash screen with its logo and Every peso changes lives tagline."
       },
       {
@@ -49,7 +49,7 @@ const PROJECTS = [
         phase: "Getting started",
         title: "Welcome & Access Options",
         description: "Welcomes visitors and presents the main entry points: log in, create an account, or continue as a guest.",
-        image: "images/hopegive-walkthrough/02-welcome-access.webp",
+        image: "images/hopegive-walkthrough/02-welcome-access.webp?v=20261224-4",
         alt: "HopeGive welcome screen showing login, account creation, and guest access options."
       },
       {
@@ -57,7 +57,7 @@ const PROJECTS = [
         phase: "Account access",
         title: "Account Registration",
         description: "Guides new members through basic account details and the available verification choices before registration.",
-        image: "images/hopegive-walkthrough/03-account-registration.webp",
+        image: "images/hopegive-walkthrough/03-account-registration.webp?v=20261224-4",
         alt: "HopeGive account registration screen with personal detail fields and SMS or email verification options."
       },
       {
@@ -65,7 +65,7 @@ const PROJECTS = [
         phase: "Account access",
         title: "Member Sign In",
         description: "Provides returning members with email and password access, password recovery, and available Google or Facebook sign-in options.",
-        image: "images/hopegive-walkthrough/04-member-signin.webp",
+        image: "images/hopegive-walkthrough/04-member-signin.webp?v=20261224-4",
         alt: "HopeGive sign-in screen showing email, masked password, password recovery, and social sign-in options."
       },
       {
@@ -73,7 +73,7 @@ const PROJECTS = [
         phase: "Account access",
         title: "Member Home Dashboard",
         description: "Gives members a quick overview of featured and recently added campaigns. The captured screen retains the app’s current empty-campaign state.",
-        image: "images/hopegive-walkthrough/05-member-dashboard.webp",
+        image: "images/hopegive-walkthrough/05-member-dashboard.webp?v=20261224-4",
         alt: "HopeGive member home dashboard showing the trending campaign area and recent campaign empty state, with account identifiers obscured."
       },
       {
@@ -81,7 +81,7 @@ const PROJECTS = [
         phase: "Campaigns & community",
         title: "Campaign Feed & Post Composer",
         description: "Organizes updates into All, Official, Community, and Live Campaigns, with a composer interface for creating community posts.",
-        image: "images/hopegive-walkthrough/06-campaign-feed.webp",
+        image: "images/hopegive-walkthrough/06-campaign-feed.webp?v=20261224-4",
         alt: "HopeGive campaign feed with category filters and a post composer; the account name is obscured."
       },
       {
@@ -89,7 +89,7 @@ const PROJECTS = [
         phase: "Campaigns & community",
         title: "Community Directory",
         description: "Shows the community directory and account roles. Names and profile images are intentionally blurred in this portfolio preview.",
-        image: "images/hopegive-walkthrough/07-community-directory.webp",
+        image: "images/hopegive-walkthrough/07-community-directory.webp?v=20261224-4",
         alt: "HopeGive community directory showing user entries and roles, with names and profile photos blurred for privacy."
       },
       {
@@ -97,7 +97,7 @@ const PROJECTS = [
         phase: "Donations & impact",
         title: "Donation History",
         description: "Provides a dedicated view for members to review their donation activity. This capture shows the empty state before donations are recorded.",
-        image: "images/hopegive-walkthrough/08-donation-history.webp",
+        image: "images/hopegive-walkthrough/08-donation-history.webp?v=20261224-4",
         alt: "HopeGive My Donations screen showing the donation history empty state."
       },
       {
@@ -105,7 +105,7 @@ const PROJECTS = [
         phase: "Donations & impact",
         title: "Payment Methods",
         description: "Displays the payment-method selection interface, including GCash, Maya, and credit or debit card options. No payment credentials are shown.",
-        image: "images/hopegive-walkthrough/09-payment-methods.webp",
+        image: "images/hopegive-walkthrough/09-payment-methods.webp?v=20261224-4",
         alt: "HopeGive payment method screen showing GCash, Maya, and card options without account credentials."
       },
       {
@@ -113,7 +113,7 @@ const PROJECTS = [
         phase: "Donations & impact",
         title: "Impact Report",
         description: "Presents a member-facing view of giving impact and donation totals. The screenshot shows the current no-donations state.",
-        image: "images/hopegive-walkthrough/10-impact-report.webp",
+        image: "images/hopegive-walkthrough/10-impact-report.webp?v=20261224-4",
         alt: "HopeGive impact report screen showing the no-donations empty state."
       },
       {
