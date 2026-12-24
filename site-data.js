@@ -47,7 +47,99 @@ const PROJECTS = [
     status: "In Development",
     github: "https://github.com/allenmoronivillegas-glitch/eventease",
     demo: "",
-    apk: ""
+    apk: "",
+    walkthroughId: "eventease-walkthrough",
+    walkthroughButtonLabel: "View App Walkthrough",
+    screenshots: [
+      {
+        step: "01",
+        phase: "Getting started",
+        title: "App Launch",
+        description: "Introduces the EventEase brand and its Plan. Manage. Celebrate. tagline before the organizer enters the app.",
+        image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/98a0dbe9-eb77-416e-a80c-fbcdf7102b70.webp",
+        alt: "EventEase splash screen showing the app logo and Plan. Manage. Celebrate. tagline."
+      },
+      {
+        step: "02",
+        phase: "Getting started",
+        title: "Organizer Dashboard",
+        description: "Provides the organizer's starting point, with event and attendee totals and quick actions to register an attendee or create an event.",
+        image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/531868fe-845e-4943-b7ae-52ba85c9b1e6.webp",
+        alt: "EventEase organizer dashboard showing total events, total attendees, checked-in count, and primary actions."
+      },
+      {
+        step: "03",
+        phase: "Event creation",
+        title: "Create New Event — Basic Information",
+        description: "Starts an event draft by entering the event title, selecting its category, and setting the venue capacity.",
+        image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/baa44f3d-69e8-4222-a1bd-ec41e464e9a6.webp",
+        alt: "EventEase Create New Event form showing event title, category, and capacity fields."
+      },
+      {
+        step: "04",
+        phase: "Event creation",
+        title: "Create New Event — Schedule & Venue",
+        description: "Completes the draft details with the event date, time, venue, virtual or hybrid option, and description before saving the draft.",
+        image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/32201f0d-c6b5-4a04-93fd-139494bf4e35.webp",
+        alt: "EventEase Create New Event form showing date, time, location, virtual or hybrid toggle, description, and Save Draft action."
+      },
+      {
+        step: "05",
+        phase: "Event management",
+        title: "Event Overview & Live Metrics",
+        description: "Shows the saved event overview, including its category, status, date, time, venue, total capacity, registrations, check-ins, and check-in rate.",
+        image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/2b5e7d88-51ba-47de-beeb-eb94db7f5805.webp",
+        alt: "EventEase event overview for AI and Cloud Architecture Summit with event details and live event metrics."
+      },
+      {
+        step: "06",
+        phase: "Attendee registration",
+        title: "Register Attendee",
+        description: "Associates a new attendee with an event by entering the attendee's name, email address, ticket pass, and contact phone.",
+        image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/abd150a1-0892-49c7-a31a-6e4d3e5fc650.webp",
+        alt: "EventEase Register Attendee form with a sample attendee record, event selection, ticket pass, email, and phone fields."
+      },
+      {
+        step: "07",
+        phase: "Attendee registration",
+        title: "Registration Saved Successfully",
+        description: "Confirms that the attendee record was saved to Firebase and shows the updated registered-attendee total in the event metrics.",
+        image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/727726f0-4daf-4ee2-8f03-ec0a7c242402.webp",
+        alt: "EventEase event metrics after registration, with a successful Firebase save confirmation and one registered attendee."
+      },
+      {
+        step: "08",
+        phase: "Broadcast announcements",
+        title: "Broadcasts — Empty State",
+        description: "Introduces the Broadcasts area, where the organizer can filter announcements by event and see the empty state before sending a message.",
+        image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/2ed97f5e-efeb-45be-9446-efaf767afecb.webp",
+        alt: "EventEase Broadcasts page showing the All Events filter and no broadcasts found empty state."
+      },
+      {
+        step: "09",
+        phase: "Broadcast announcements",
+        title: "Create a Broadcast Announcement",
+        description: "Opens the announcement form and provides fields for event destination, audience target, priority level, headline, and message details.",
+        image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/761ca2ca-7b96-4074-ae16-65cbab02276c.webp",
+        alt: "EventEase blank Broadcast Announcement form showing event destination, audience target, priority, headline, and message fields."
+      },
+      {
+        step: "10",
+        phase: "Broadcast announcements",
+        title: "Compose the Announcement",
+        description: "Shows a completed sample announcement with its selected event, all-attendees audience, normal priority, headline, and message.",
+        image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/201888b1-f41b-4019-aa4e-998ff49902dc.webp",
+        alt: "EventEase Broadcast Announcement form filled with sample Schedule Update headline and message."
+      },
+      {
+        step: "11",
+        phase: "Broadcast announcements",
+        title: "Broadcast Sent Successfully",
+        description: "Displays the new announcement in the Broadcasts list and confirms that the broadcast was sent to all attendees.",
+        image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/1c17f0a7-8abc-4136-b08e-931d6e0c72ab.webp",
+        alt: "EventEase Broadcasts list showing the sent Schedule Update announcement and success toast."
+      }
+    ]
   },
   {
     name: "HopeGive App",
