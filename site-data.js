@@ -65,7 +65,8 @@ const PROJECTS = [
         title: "Organizer Dashboard",
         description: "Provides the organizer's starting point, with event and attendee totals and quick actions to register an attendee or create an event.",
         image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/531868fe-845e-4943-b7ae-52ba85c9b1e6.webp",
-        alt: "EventEase organizer dashboard showing total events, total attendees, checked-in count, and primary actions."
+        alt: "EventEase organizer dashboard showing total events, total attendees, checked-in count, and primary actions.",
+        redactions: [{ x: 4.7, y: 14.2, w: 12.7, h: 5.1, shape: "circle" }]
       },
       {
         step: "03",
@@ -97,7 +98,12 @@ const PROJECTS = [
         title: "Register Attendee",
         description: "Associates a new attendee with an event by entering the attendee's name, email address, ticket pass, and contact phone.",
         image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/abd150a1-0892-49c7-a31a-6e4d3e5fc650.webp",
-        alt: "EventEase Register Attendee form with a sample attendee record, event selection, ticket pass, email, and phone fields."
+        alt: "EventEase Register Attendee form with sample personal details obscured, alongside event selection and ticket pass.",
+        redactions: [
+          { x: 22.8, y: 42.5, w: 36.5, h: 2.9 },
+          { x: 22.8, y: 51.6, w: 49.0, h: 2.9 },
+          { x: 22.8, y: 72.5, w: 36.0, h: 3.0 }
+        ]
       },
       {
         step: "07",
