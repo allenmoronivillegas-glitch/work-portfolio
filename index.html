@@ -339,7 +339,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--muted);f
 </main>
 <footer>Allen Moroni T. Villegas · Digos, Philippines · <a href="https://github.com/allenmoronivillegas-glitch" target="_blank" rel="noopener">GitHub</a></footer>
 
-<script src="site-data.js?v=20261224-2"></script>
+<script src="site-data.js?v=20261224-3"></script>
 <script>
 /* Safety net: if site-data.js was not uploaded next to index.html, show the placeholder
    cards anyway so the page is never empty. Upload site-data.js to your repo to edit them. */
@@ -448,7 +448,7 @@ if(hopeProject&&Array.isArray(hopeProject.screenshots)&&walkthroughRoot){
   var card=h("article","walkthrough-step");
   var frame=h("div","walkthrough-shot");
   var image=h("img");
-  image.src="images/hopegive-walkthrough/"+step.image;
+  image.src=step.image;
   image.alt=step.alt||step.title;
   image.loading="lazy";
   image.decoding="async";
