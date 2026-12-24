@@ -41,7 +41,7 @@ const PROJECTS = [
         phase: "Getting started",
         title: "App Launch",
         description: "Introduces HopeGive’s visual identity and its purpose as a community-focused mobile giving platform.",
-        image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/5d914749-aabe-4d58-b526-671e6e125d18.webp",
+        image: "images/hopegive-walkthrough/01-app-splash.webp",
         alt: "HopeGive mobile application splash screen with its logo and Every peso changes lives tagline."
       },
       {
@@ -49,7 +49,7 @@ const PROJECTS = [
         phase: "Getting started",
         title: "Welcome & Access Options",
         description: "Welcomes visitors and presents the main entry points: log in, create an account, or continue as a guest.",
-        image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/e2f1de37-a5bd-4839-9e1e-a4f67809c677.webp",
+        image: "images/hopegive-walkthrough/02-welcome-access.webp",
         alt: "HopeGive welcome screen showing login, account creation, and guest access options."
       },
       {
@@ -57,7 +57,7 @@ const PROJECTS = [
         phase: "Account access",
         title: "Account Registration",
         description: "Guides new members through basic account details and the available verification choices before registration.",
-        image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/5aa18a13-8086-405f-83ac-9beeaeb6bbbf.webp",
+        image: "images/hopegive-walkthrough/03-account-registration.webp",
         alt: "HopeGive account registration screen with personal detail fields and SMS or email verification options."
       },
       {
@@ -65,7 +65,7 @@ const PROJECTS = [
         phase: "Account access",
         title: "Member Sign In",
         description: "Provides returning members with email and password access, password recovery, and available Google or Facebook sign-in options.",
-        image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/2ad80a02-5bae-4f85-a053-56df29536e59.webp",
+        image: "images/hopegive-walkthrough/04-member-signin.webp",
         alt: "HopeGive sign-in screen showing email, masked password, password recovery, and social sign-in options."
       },
       {
@@ -73,7 +73,7 @@ const PROJECTS = [
         phase: "Account access",
         title: "Member Home Dashboard",
         description: "Gives members a quick overview of featured and recently added campaigns. The captured screen retains the app’s current empty-campaign state.",
-        image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/9d594677-7d9d-4204-adc5-a042c6cc8b6e.webp",
+        image: "images/hopegive-walkthrough/05-member-dashboard.webp",
         alt: "HopeGive member home dashboard showing the trending campaign area and recent campaign empty state, with account identifiers obscured."
       },
       {
@@ -81,7 +81,7 @@ const PROJECTS = [
         phase: "Campaigns & community",
         title: "Campaign Feed & Post Composer",
         description: "Organizes updates into All, Official, Community, and Live Campaigns, with a composer interface for creating community posts.",
-        image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/5489ea28-ceef-4046-9bb0-9d2b792c1a17.webp",
+        image: "images/hopegive-walkthrough/06-campaign-feed.webp",
         alt: "HopeGive campaign feed with category filters and a post composer; the account name is obscured."
       },
       {
@@ -89,7 +89,7 @@ const PROJECTS = [
         phase: "Campaigns & community",
         title: "Community Directory",
         description: "Shows the community directory and account roles. Names and profile images are intentionally blurred in this portfolio preview.",
-        image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/021285ae-c91c-4f92-af57-e6dba2b92b6b.webp",
+        image: "images/hopegive-walkthrough/07-community-directory.webp",
         alt: "HopeGive community directory showing user entries and roles, with names and profile photos blurred for privacy."
       },
       {
@@ -97,7 +97,7 @@ const PROJECTS = [
         phase: "Donations & impact",
         title: "Donation History",
         description: "Provides a dedicated view for members to review their donation activity. This capture shows the empty state before donations are recorded.",
-        image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/860ecdca-c9dd-402d-9341-b6d9d173887d.webp",
+        image: "images/hopegive-walkthrough/08-donation-history.webp",
         alt: "HopeGive My Donations screen showing the donation history empty state."
       },
       {
@@ -105,7 +105,7 @@ const PROJECTS = [
         phase: "Donations & impact",
         title: "Payment Methods",
         description: "Displays the payment-method selection interface, including GCash, Maya, and credit or debit card options. No payment credentials are shown.",
-        image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/f0b7ae07-d814-4892-8671-036d28bc054c.webp",
+        image: "images/hopegive-walkthrough/09-payment-methods.webp",
         alt: "HopeGive payment method screen showing GCash, Maya, and card options without account credentials."
       },
       {
@@ -113,33 +113,10 @@ const PROJECTS = [
         phase: "Donations & impact",
         title: "Impact Report",
         description: "Presents a member-facing view of giving impact and donation totals. The screenshot shows the current no-donations state.",
-        image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/ebf0af06-27d1-4efc-9e2d-fe1c545abc01.webp",
+        image: "images/hopegive-walkthrough/10-impact-report.webp",
         alt: "HopeGive impact report screen showing the no-donations empty state."
       },
       {
-        step: "11",
-        phase: "Communication & profile",
-        title: "Messenger",
-        description: "Brings conversations with the HopeGive Assistant, admin team, and support team into one inbox. Personal names and message previews are blurred.",
-        image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/8a8fc27d-cf73-43d0-9c41-a417b2f26e8d.webp",
-        alt: "HopeGive Messenger inbox with assistant, admin, and support conversations; private message details are obscured."
-      },
-      {
-        step: "12",
-        phase: "Communication & profile",
-        title: "Notifications",
-        description: "Provides a central place for campaign and account updates, with a clear empty state when there are no new notifications.",
-        image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/8faeb0e4-f758-4c9d-9e67-e9c7fe18cae7.webp",
-        alt: "HopeGive notifications screen showing the no-notifications empty state."
-      },
-      {
-        step: "13",
-        phase: "Communication & profile",
-        title: "Profile & Account Overview",
-        description: "Combines a member summary with shortcuts to donations, community users, messaging, impact reports, payment methods, notifications, and sign-out. The account name is obscured.",
-        image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/97c3e50a-9cf1-4645-923e-3aa5b16a57e9.webp",
-        alt: "HopeGive member profile and account overview with giving metrics and account shortcuts; the account name is blurred."
-      }
     ]
   },
   {
@@ -198,7 +175,7 @@ const ACHIEVEMENTS = [
   {
     type: "certificate",
     badge: "",
-    image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/3f9920e8-52e1-4d03-888d-e679baf1bd20.webp",
+    image: "",
     imageAlt: "CodeCraft Expo 2026 certificate of participation awarded to Allen Moroni Villegas on May 28, 2026.",
     title: "CodeCraft Expo 2026 — Certificate of Participation",
     description: "Recognized for active participation during CodeCraft Expo 2026, including presenting a developed system and showcasing preparation, creativity, collaboration, and technical skills.",
@@ -209,7 +186,7 @@ const ACHIEVEMENTS = [
   {
     type: "certificate",
     badge: "",
-    image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/2f184f24-17c1-45f5-88ee-ae7c68c39af3.webp",
+    image: "",
     imageAlt: "Certificate of completion for Introduction to AI Literacy and Responsible Use, issued September 15, 2026, to Allen Moroni Villegas.",
     title: "Introduction to AI Literacy and Responsible Use",
     description: "Completed a self-paced micro-credential course within five hours of study, aligned with PQF Level 6 descriptors, under the Handog ng Pangulo Caravan: ACHIEVE-ing Future-Ready Skills through Micro-credentials.",
