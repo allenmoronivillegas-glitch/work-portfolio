@@ -210,7 +210,7 @@ dialog.walkthrough-image-lightbox[open] .walkthrough-lightbox-panel{animation:wa
 .ach h3{margin:0!important;font-size:1.02rem!important}
 .ad{margin:0;color:#d6d6d6;font-size:.93rem}
 .ach img{width:100%;border-radius:12px;border:1px solid var(--line);display:block}
-.ach .pl{margin-top:6px}
+.ach .pl{margin-top:8px;display:flex;visibility:visible;opacity:1;position:relative;z-index:2}.ach .achievement-cta-link{display:inline-flex!important;align-items:center;justify-content:center;min-height:36px;padding:8px 14px;border:1px solid var(--line);border-radius:10px;color:var(--txt);background:rgba(255,255,255,.035);font-size:.88rem;font-weight:700;text-decoration:none;visibility:visible;opacity:1;position:relative;z-index:2}.ach .achievement-cta-link:hover{border-color:var(--v);transform:translateY(-2px)}
 .bdg{width:112px;height:112px;border-radius:50%;margin:4px auto 6px;display:grid;place-items:center;text-align:center;color:var(--muted);font-size:.74rem;font-weight:600;line-height:1.25;border:2px dashed rgba(255,176,32,.55);background:radial-gradient(circle at 35% 25%,rgba(255,176,32,.2),transparent 65%),#0a0a0a;overflow:hidden;animation:bdgp 3.2s ease-in-out infinite}
 .bdg svg{width:30px;height:30px;fill:none;stroke:var(--v);stroke-width:1.6;display:block;margin:0 auto 4px}
 .bdg img{width:100%;height:100%;object-fit:cover;display:block}
@@ -393,7 +393,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--muted);f
 
 <footer>Allen Moroni T. Villegas · Digos, Philippines · <a href="https://github.com/allenmoronivillegas-glitch" target="_blank" rel="noopener">GitHub</a></footer>
 
-<script src="site-data.js?v=20261224-11"></script>
+<script src="site-data.js?v=20261224-12"></script>
 <script>
 /* Safety net: if site-data.js was not uploaded next to index.html, show the placeholder
    cards anyway so the page is never empty. Upload site-data.js to your repo to edit them. */
@@ -583,7 +583,20 @@ if(a.date)c.appendChild(h("span","dt",a.date));
 c.appendChild(h("h3",null,a.title||(t==="details"?"Add Achievement Details":"Achievement title")));
 c.appendChild(h("p","ad"+(a.description?"":" mu"),a.description||"Short description goes here."));
 if(a.credentialId)c.appendChild(h("span","cat","Credential ID: "+a.credentialId));if(a.certificateId)c.appendChild(h("span","cat","Certificate ID: "+a.certificateId));
-if(a.link){var pl=h("div","pl");pl.appendChild(lnk(a.linkLabel||"Verify certificate",a.link));c.appendChild(pl)}
+var achievementHref=a.link||"";
+var achievementLabel=a.linkLabel||"Verify certificate";
+if(a.title==="Introduction to AI Literacy and Responsible Use"){
+ achievementHref="https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/99d597ce-9c21-44b1-af31-0f93868bd490.webp";
+ achievementLabel="View Certificate";
+}
+if(achievementHref){
+ var pl=h("div","pl");
+ var achievementAnchor=lnk(achievementLabel,achievementHref);
+ achievementAnchor.className="achievement-cta-link";
+ achievementAnchor.setAttribute("aria-label",achievementLabel+" — "+(a.title||"achievement"));
+ pl.appendChild(achievementAnchor);
+ c.appendChild(pl);
+}
 ag.appendChild(c)});
 var cf=document.getElementById("cf"),nt=document.getElementById("note"),btn=cf.querySelector('button[type="submit"]'),btnLabel=btn.textContent,sending=false;
 var EJ=EMAILJS_CONFIG,useEJ=[EJ.publicKey,EJ.serviceId,EJ.templateId].every(function(v){return v&&v.indexOf("YOUR_")!==0});
