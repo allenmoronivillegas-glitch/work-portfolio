@@ -77,27 +77,6 @@ const PROJECTS = [
    To remove one: delete its { ... } block. */
 const ACHIEVEMENTS = [
   {
-    type: "certificate",
-    badge: "",
-    image: "images/ai-literacy-responsible-use.webp",
-    imageAlt: "Certificate of completion for Introduction to AI Literacy and Responsible Use, issued November 27, 2023, to Allen Moroni Villegas.",
-    title: "Introduction to AI Literacy and Responsible Use",
-    description: "Completed approximately five hours of study under the National AI Strategy Roadmap through the Training on Artificial Intelligence for Public Administration, conducted by DAP, DICT, and NEDA.",
-    certificateId: "24020101525446",
-    date: "November 27, 2023"
-  },
-  {
-    type: "certificate",
-    badge: "",
-    image: "images/codecraft-expo-certificate.webp",
-    imageAlt: "CodeCraft Expo 2024 certificate of participation awarded to Allen Moroni Villegas on May 20, 2024.",
-    title: "CodeCraft Expo 2024 — Certificate of Participation",
-    description: "Recognized for active participation during CodeCraft Expo 2024, including presenting an innovative system and demonstrating creativity, collaboration, and technical skills.",
-    date: "May 20, 2024",
-    link: "https://docs.google.com/presentation/d/1Ahgq5_r7xPXvhyrOLk0CPQKWsTCh29-XaDObevVNLto/edit?slide=id.p1#slide=id.p1",
-    linkLabel: "View Presentation"
-  },
-  {
     type: "badge",
     badge: "images/ms-word-associate-badge.webp",
     badgeMode: "contain",
@@ -111,8 +90,29 @@ const ACHIEVEMENTS = [
   {
     type: "certificate",
     badge: "",
+    image: "images/codecraft-expo-certificate.webp",
+    imageAlt: "CodeCraft Expo 2026 certificate of participation awarded to Allen Moroni Villegas on May 28, 2026.",
+    title: "CodeCraft Expo 2026 — Certificate of Participation",
+    description: "Recognized for active participation during CodeCraft Expo 2026, including presenting a developed system and showcasing preparation, creativity, collaboration, and technical skills.",
+    date: "May 28, 2026",
+    link: "https://docs.google.com/presentation/d/1Ahgq5_r7xPXvhyrOLk0CPQKWsTCh29-XaDObevVNLto/edit?slide=id.p1#slide=id.p1",
+    linkLabel: "View Presentation"
+  },
+  {
+    type: "certificate",
+    badge: "",
+    image: "images/ai-literacy-responsible-use.webp",
+    imageAlt: "Certificate of completion for Introduction to AI Literacy and Responsible Use, issued September 15, 2026, to Allen Moroni Villegas.",
+    title: "Introduction to AI Literacy and Responsible Use",
+    description: "Completed a self-paced micro-credential course within five hours of study, aligned with PQF Level 6 descriptors, under the Handog ng Pangulo Caravan: ACHIEVE-ing Future-Ready Skills through Micro-credentials.",
+    certificateId: "3B23R49LGZA5W",
+    date: "September 15, 2026"
+  },
+  {
+    type: "certificate",
+    badge: "",
     image: "images/ebhealth-deployment-certificate.png",
-    imageAlt: "Certificate of System Deployment awarded to Allen Moroni Villegas for the eBHealth deployment on December 21, 2026",
+    imageAlt: "Certificate of System Deployment awarded to Allen Moroni Villegas for the eBHealth deployment on December 21, 2026.",
     title: "Certificate of System Deployment",
     description: "Awarded to Allen Moroni Villegas for deploying eBHealth at Camanchiles Barangay Health Center. Issued by Mariano De Jose Jr., RN, Nurse II – Nurse Deployment Program (NDP).",
     date: "December 21, 2026",
