@@ -175,8 +175,8 @@ const ACHIEVEMENTS = [
   {
     type: "certificate",
     badge: "",
-    image: "images/codecraft-expo-2026.webp",
-    imageAlt: "Updated CodeCraft Expo 2026 certificate of participation awarded to Allen Moroni Villegas.",
+    image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/44c6b52a-6755-47af-807f-86f0a344d907.webp",
+    imageAlt: "CodeCraft Expo 2026 certificate of participation awarded to Allen Moroni Villegas on May 28, 2026.",
     title: "CodeCraft Expo 2026 — Certificate of Participation",
     description: "Recognized for active participation during CodeCraft Expo 2026, including presenting a developed system and showcasing preparation, creativity, collaboration, and technical skills.",
     date: "May 28, 2026",
@@ -186,8 +186,8 @@ const ACHIEVEMENTS = [
   {
     type: "certificate",
     badge: "",
-    image: "",
-    imageAlt: "Updated 2026 certificate image to be added.",
+    image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/99d597ce-9c21-44b1-af31-0f93868bd490.webp",
+    imageAlt: "Introduction to AI Literacy and Responsible Use certificate issued on 15 September 2026 to Allen Moroni Villegas.",
     title: "Introduction to AI Literacy and Responsible Use",
     description: "Completed a self-paced micro-credential course within five hours of study, aligned with PQF Level 6 descriptors, under the Handog ng Pangulo Caravan: ACHIEVE-ing Future-Ready Skills through Micro-credentials.",
     certificateId: "3B23R49LGZA5W",
