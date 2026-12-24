@@ -61,15 +61,31 @@ const PROJECTS = [
       },
       {
         step: "02",
+        phase: "Account access",
+        title: "Create an Account",
+        description: "Shows the sign-up experience, with fields for the organizer's name, email, password, and password confirmation, plus Google sign-up.",
+        image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/5d1b867c-4dc6-46d5-a23a-3aa269d45710.webp",
+        alt: "EventEase Create your account screen with blank name, email, password, and confirmation fields and a Google sign-up option."
+      },
+      {
+        step: "03",
+        phase: "Account access",
+        title: "Member Sign In",
+        description: "Shows the login experience for returning organizers, including email and password fields, password recovery, and Google sign-in.",
+        image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/70536af9-5bb3-4fe1-89b1-929f88a76e19.webp",
+        alt: "EventEase Welcome back login screen with blank email and password fields, Forgot password link, and Google sign-in."
+      },
+      {
+        step: "04",
         phase: "Getting started",
         title: "Organizer Dashboard",
         description: "Provides the organizer's starting point, with event and attendee totals and quick actions to register an attendee or create an event.",
         image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/531868fe-845e-4943-b7ae-52ba85c9b1e6.webp",
-        alt: "EventEase organizer dashboard showing total events, total attendees, checked-in count, and primary actions.",
+        alt: "EventEase organizer dashboard showing event totals and primary actions; the profile photo is obscured.",
         redactions: [{ x: 4.7, y: 14.2, w: 12.7, h: 5.1, shape: "circle" }]
       },
       {
-        step: "03",
+        step: "05",
         phase: "Event creation",
         title: "Create New Event — Basic Information",
         description: "Starts an event draft by entering the event title, selecting its category, and setting the venue capacity.",
@@ -77,7 +93,7 @@ const PROJECTS = [
         alt: "EventEase Create New Event form showing event title, category, and capacity fields."
       },
       {
-        step: "04",
+        step: "06",
         phase: "Event creation",
         title: "Create New Event — Schedule & Venue",
         description: "Completes the draft details with the event date, time, venue, virtual or hybrid option, and description before saving the draft.",
@@ -85,7 +101,15 @@ const PROJECTS = [
         alt: "EventEase Create New Event form showing date, time, location, virtual or hybrid toggle, description, and Save Draft action."
       },
       {
-        step: "05",
+        step: "07",
+        phase: "Event management",
+        title: "Events Directory",
+        description: "Lists events with search and category filters, registration progress, check-in totals, and actions to manage or publish an event.",
+        image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/132f781d-b45b-4566-951f-11256aaf6629.webp",
+        alt: "EventEase Events Directory showing search and category filters and an event card with registration progress and management actions."
+      },
+      {
+        step: "08",
         phase: "Event management",
         title: "Event Overview & Live Metrics",
         description: "Shows the saved event overview, including its category, status, date, time, venue, total capacity, registrations, check-ins, and check-in rate.",
@@ -93,12 +117,12 @@ const PROJECTS = [
         alt: "EventEase event overview for AI and Cloud Architecture Summit with event details and live event metrics."
       },
       {
-        step: "06",
+        step: "09",
         phase: "Attendee registration",
         title: "Register Attendee",
-        description: "Associates a new attendee with an event by entering the attendee's name, email address, ticket pass, and contact phone.",
+        description: "Associates a new attendee with an event by entering the attendee's name, email address, ticket pass, and contact phone. Sample personal details are obscured.",
         image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/abd150a1-0892-49c7-a31a-6e4d3e5fc650.webp",
-        alt: "EventEase Register Attendee form with sample personal details obscured, alongside event selection and ticket pass.",
+        alt: "EventEase Register Attendee form with sample name, email, and phone details obscured.",
         redactions: [
           { x: 22.8, y: 42.5, w: 36.5, h: 2.9 },
           { x: 22.8, y: 51.6, w: 49.0, h: 2.9 },
@@ -106,7 +130,7 @@ const PROJECTS = [
         ]
       },
       {
-        step: "07",
+        step: "10",
         phase: "Attendee registration",
         title: "Registration Saved Successfully",
         description: "Confirms that the attendee record was saved to Firebase and shows the updated registered-attendee total in the event metrics.",
@@ -114,23 +138,51 @@ const PROJECTS = [
         alt: "EventEase event metrics after registration, with a successful Firebase save confirmation and one registered attendee."
       },
       {
-        step: "08",
+        step: "11",
+        phase: "Attendee registration",
+        title: "Attendees Directory",
+        description: "Provides a searchable list of event attendees, with ticket-tier and registration-status filters. Sample attendee names and email addresses are obscured.",
+        image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/d8c4efc7-cb81-4041-9e97-cce3df22cffa.webp",
+        alt: "EventEase Attendees directory with sample attendee names and email addresses obscured.",
+        redactions: [
+          { x: 21.0, y: 55.2, w: 35.5, h: 4.2 },
+          { x: 21.0, y: 64.0, w: 38.5, h: 4.2 }
+        ]
+      },
+      {
+        step: "12",
+        phase: "Schedule & timeline",
+        title: "Master Schedule & Timeline",
+        description: "Provides a combined schedule view for event sessions and tracks, with an event filter and an empty state before agenda sessions are added.",
+        image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/c0606399-45ae-437e-b1c4-dc501f4bb0c9.webp",
+        alt: "EventEase Master Schedule and Timeline page showing the All Events Combined filter and no sessions planned."
+      },
+      {
+        step: "13",
+        phase: "Schedule & timeline",
+        title: "Add Agenda Session",
+        description: "Opens the session form to associate a session with an event and enter its title, time slot, speaker or host, room, and track.",
+        image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/0972db22-3aa4-40b9-8158-622962e41286.webp",
+        alt: "EventEase Add Agenda Session form showing the associated event, session title, time slot, speaker, room, and track fields."
+      },
+      {
+        step: "14",
         phase: "Broadcast announcements",
         title: "Broadcasts — Empty State",
         description: "Introduces the Broadcasts area, where the organizer can filter announcements by event and see the empty state before sending a message.",
-        image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/2ed97f5e-efeb-45be-9446-efaf767afecb.webp",
+        image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/f3b627d1-e20e-4fe3-9c1b-e73dc0c53c5b.webp",
         alt: "EventEase Broadcasts page showing the All Events filter and no broadcasts found empty state."
       },
       {
-        step: "09",
+        step: "15",
         phase: "Broadcast announcements",
         title: "Create a Broadcast Announcement",
         description: "Opens the announcement form and provides fields for event destination, audience target, priority level, headline, and message details.",
-        image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/761ca2ca-7b96-4074-ae16-65cbab02276c.webp",
+        image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/9d54eaba-96a3-47e1-a890-63150a1c9e45.webp",
         alt: "EventEase blank Broadcast Announcement form showing event destination, audience target, priority, headline, and message fields."
       },
       {
-        step: "10",
+        step: "16",
         phase: "Broadcast announcements",
         title: "Compose the Announcement",
         description: "Shows a completed sample announcement with its selected event, all-attendees audience, normal priority, headline, and message.",
@@ -138,12 +190,34 @@ const PROJECTS = [
         alt: "EventEase Broadcast Announcement form filled with sample Schedule Update headline and message."
       },
       {
-        step: "11",
+        step: "17",
         phase: "Broadcast announcements",
         title: "Broadcast Sent Successfully",
         description: "Displays the new announcement in the Broadcasts list and confirms that the broadcast was sent to all attendees.",
         image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/1c17f0a7-8abc-4136-b08e-931d6e0c72ab.webp",
         alt: "EventEase Broadcasts list showing the sent Schedule Update announcement and success toast."
+      },
+      {
+        step: "18",
+        phase: "Settings & preferences",
+        title: "Profile & Appearance Settings",
+        description: "Shows profile, photo, and appearance preferences. Personal profile details and the profile photo are obscured for privacy.",
+        image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/75ad97b6-31d4-45c7-8350-5d763c445dd6.webp",
+        alt: "EventEase Settings screen showing profile, profile photo, and appearance options with personal identity details obscured.",
+        redactions: [
+          { x: 6.5, y: 12.0, w: 12.2, h: 5.8, shape: "circle" },
+          { x: 21.5, y: 13.0, w: 49.0, h: 4.7 },
+          { x: 8.0, y: 47.3, w: 72.5, h: 4.8 },
+          { x: 8.0, y: 56.0, w: 72.5, h: 4.8 }
+        ]
+      },
+      {
+        step: "19",
+        phase: "Settings & preferences",
+        title: "Notifications, Security & Account Settings",
+        description: "Shows notification preferences for new registrations, check-ins, and daily summaries, along with password-reset and account controls.",
+        image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/943b5a61-14f9-402b-a1d0-6f0259469c52.webp",
+        alt: "EventEase Settings screen showing notification toggles, security password reset, and account options."
       }
     ]
   },
