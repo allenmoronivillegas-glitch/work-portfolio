@@ -363,7 +363,9 @@ const ACHIEVEMENTS = [
     title: "Introduction to AI Literacy and Responsible Use",
     description: "Completed a self-paced micro-credential course within five hours of study, aligned with PQF Level 6 descriptors, under the Handog ng Pangulo Caravan: ACHIEVE-ing Future-Ready Skills through Micro-credentials.",
     certificateId: "3B23R49LGZA5W",
-    date: "September 15, 2026"
+    date: "September 15, 2026",
+    link: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/99d597ce-9c21-44b1-af31-0f93868bd490.webp",
+    linkLabel: "View Certificate"
   },
   {
     type: "certificate",
