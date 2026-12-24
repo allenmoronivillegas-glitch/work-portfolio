@@ -82,7 +82,7 @@ const PROJECTS = [
         description: "Provides the organizer's starting point, with event and attendee totals and quick actions to register an attendee or create an event.",
         image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/531868fe-845e-4943-b7ae-52ba85c9b1e6.webp",
         alt: "EventEase organizer dashboard showing event totals and primary actions; the profile photo is obscured.",
-        redactions: [{ x: 4.7, y: 14.2, w: 12.7, h: 5.1, shape: "circle" }]
+        redactions: [{ x: 4.9, y: 12.7, w: 11.8, h: 5.8, shape: "circle" }]
       },
       {
         step: "05",
@@ -124,9 +124,9 @@ const PROJECTS = [
         image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/abd150a1-0892-49c7-a31a-6e4d3e5fc650.webp",
         alt: "EventEase Register Attendee form with sample name, email, and phone details obscured.",
         redactions: [
-          { x: 22.8, y: 42.5, w: 36.5, h: 2.9 },
-          { x: 22.8, y: 51.6, w: 49.0, h: 2.9 },
-          { x: 22.8, y: 72.5, w: 36.0, h: 3.0 }
+          { x: 21.5, y: 38.5, w: 54.0, h: 4.6 },
+          { x: 21.5, y: 47.5, w: 56.0, h: 4.6 },
+          { x: 21.5, y: 64.0, w: 48.0, h: 4.6 }
         ]
       },
       {
@@ -145,8 +145,8 @@ const PROJECTS = [
         image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/d8c4efc7-cb81-4041-9e97-cce3df22cffa.webp",
         alt: "EventEase Attendees directory with sample attendee names and email addresses obscured.",
         redactions: [
-          { x: 21.0, y: 55.2, w: 35.5, h: 4.2 },
-          { x: 21.0, y: 64.0, w: 38.5, h: 4.2 }
+          { x: 22.5, y: 49.6, w: 40.0, h: 4.5 },
+          { x: 22.5, y: 59.0, w: 42.0, h: 4.5 }
         ]
       },
       {
@@ -205,10 +205,10 @@ const PROJECTS = [
         image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/75ad97b6-31d4-45c7-8350-5d763c445dd6.webp",
         alt: "EventEase Settings screen showing profile, profile photo, and appearance options with personal identity details obscured.",
         redactions: [
-          { x: 6.5, y: 12.0, w: 12.2, h: 5.8, shape: "circle" },
-          { x: 21.5, y: 13.0, w: 49.0, h: 4.7 },
-          { x: 8.0, y: 47.3, w: 72.5, h: 4.8 },
-          { x: 8.0, y: 56.0, w: 72.5, h: 4.8 }
+          { x: 7.0, y: 13.2, w: 13.0, h: 6.3, shape: "circle" },
+          { x: 23.5, y: 14.7, w: 50.0, h: 4.3 },
+          { x: 8.0, y: 52.0, w: 77.0, h: 5.4 },
+          { x: 8.0, y: 61.4, w: 77.0, h: 5.4 }
         ]
       },
       {
