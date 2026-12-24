@@ -176,7 +176,7 @@ const ACHIEVEMENTS = [
     type: "certificate",
     badge: "",
     image: "images/codecraft-expo-2026.webp",
-    imageAlt: "Updated CodeCraft Expo 2026 certificate of participation awarded to Allen Moroni Villegas on May 29, 2026.",
+    imageAlt: "Updated CodeCraft Expo 2026 certificate of participation awarded to Allen Moroni Villegas.",
     title: "CodeCraft Expo 2026 — Certificate of Participation",
     description: "Recognized for active participation during CodeCraft Expo 2026, including presenting a developed system and showcasing preparation, creativity, collaboration, and technical skills.",
     date: "May 28, 2026",
