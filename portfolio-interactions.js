@@ -93,7 +93,7 @@ document.querySelectorAll('#toolkit .cols>.card').forEach((card,index)=>{
  const inner=document.createElement('div');inner.className='tool-flip-inner';
  const front=document.createElement('div');front.className='tool-face tool-front';
  original.forEach(node=>front.append(node));
- const heading=front.querySelector('h3');if(heading)heading.prepend(icon(mapTitle(title)));
+ const heading=front.querySelector('h3');
  const frontButton=document.createElement('button');frontButton.type='button';frontButton.className='flip-trigger';frontButton.append(icon('refresh'),document.createTextNode('Flip for details'));frontButton.setAttribute('aria-pressed','false');
  front.append(frontButton);
  const back=document.createElement('div');back.className='tool-face tool-back';
