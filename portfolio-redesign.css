@@ -194,3 +194,22 @@ header nav .ui-premium-icon svg{width:15px;height:15px}
 @media(max-width:1100px){.fl{right:1%;width:min(34vw,340px)}.orbital-core{width:clamp(116px,14vw,148px)}.orbital-monogram{font-size:2.2rem}}
 @media(max-width:900px){.fl{display:none}}
 @media(prefers-reduced-motion:reduce){.orbital-aura,.orbital-ring,.orbital-core,.orbital-node{animation:none!important}}
+
+
+/* Step-only screenshot navigation and non-step feature labels */
+.walkthrough-lightbox-navigation{display:flex;align-items:center;justify-content:center;gap:clamp(8px,2vw,22px);flex:1;min-height:0;min-width:0}
+.walkthrough-lightbox-navigation .walkthrough-lightbox-stage{flex:1;min-width:0}
+.walkthrough-lightbox-arrow{display:grid;place-items:center;flex:none;width:46px;height:46px;border:1px solid rgba(215,181,116,.32);border-radius:15px;background:linear-gradient(145deg,rgba(215,181,116,.14),rgba(215,181,116,.045));color:var(--p);box-shadow:0 10px 26px rgba(0,0,0,.24);cursor:pointer;transition:transform .25s,border-color .25s,background .25s,opacity .25s}
+.walkthrough-lightbox-arrow svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.walkthrough-lightbox-arrow:hover:not(:disabled){transform:translateY(-2px) scale(1.04);border-color:var(--p);background:rgba(215,181,116,.21)}
+.walkthrough-lightbox-arrow:disabled{opacity:.26;cursor:not-allowed;box-shadow:none}
+.walkthrough-lightbox-arrow[hidden]{display:none!important}
+.walkthrough-feature-label{display:inline-flex;align-items:center;align-self:flex-start;margin:0 0 8px;padding:5px 9px;border:1px solid rgba(215,181,116,.24);border-radius:999px;background:rgba(215,181,116,.075);color:var(--p);font-size:.65rem;font-weight:800;letter-spacing:.12em}
+@media(max-width:600px){
+ .walkthrough-lightbox-navigation{gap:3px}
+ .walkthrough-lightbox-arrow{width:36px;height:40px;border-radius:11px}
+ .walkthrough-lightbox-arrow svg{width:18px;height:18px}
+ .walkthrough-lightbox-stage{padding:6px}
+ .walkthrough-lightbox-stage .walkthrough-image-wrap{height:74dvh}
+}
+@media(prefers-reduced-motion:reduce){.walkthrough-lightbox-arrow{transition:none}.walkthrough-lightbox-arrow:hover:not(:disabled){transform:none}}
