@@ -150,56 +150,56 @@ const PROJECTS = [
         ]
       },
       {
-        step: "12",
-        phase: "Schedule & timeline",
+        kind: "feature",
+        phase: "Additional features · Schedule & timeline",
         title: "Master Schedule & Timeline",
         description: "Provides a combined schedule view for event sessions and tracks, with an event filter and an empty state before agenda sessions are added.",
         image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/c0606399-45ae-437e-b1c4-dc501f4bb0c9.webp",
         alt: "EventEase Master Schedule and Timeline page showing the All Events Combined filter and no sessions planned."
       },
       {
-        step: "13",
-        phase: "Schedule & timeline",
+        kind: "feature",
+        phase: "Additional features · Schedule & timeline",
         title: "Add Agenda Session",
         description: "Opens the session form to associate a session with an event and enter its title, time slot, speaker or host, room, and track.",
         image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/0972db22-3aa4-40b9-8158-622962e41286.webp",
         alt: "EventEase Add Agenda Session form showing the associated event, session title, time slot, speaker, room, and track fields."
       },
       {
-        step: "14",
-        phase: "Broadcast announcements",
+        kind: "feature",
+        phase: "Additional features · Broadcast announcements",
         title: "Broadcasts — Empty State",
         description: "Introduces the Broadcasts area, where the organizer can filter announcements by event and see the empty state before sending a message.",
         image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/f3b627d1-e20e-4fe3-9c1b-e73dc0c53c5b.webp",
         alt: "EventEase Broadcasts page showing the All Events filter and no broadcasts found empty state."
       },
       {
-        step: "15",
-        phase: "Broadcast announcements",
+        kind: "feature",
+        phase: "Additional features · Broadcast announcements",
         title: "Create a Broadcast Announcement",
         description: "Opens the announcement form and provides fields for event destination, audience target, priority level, headline, and message details.",
         image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/9d54eaba-96a3-47e1-a890-63150a1c9e45.webp",
         alt: "EventEase blank Broadcast Announcement form showing event destination, audience target, priority, headline, and message fields."
       },
       {
-        step: "16",
-        phase: "Broadcast announcements",
+        kind: "feature",
+        phase: "Additional features · Broadcast announcements",
         title: "Compose the Announcement",
         description: "Shows a completed sample announcement with its selected event, all-attendees audience, normal priority, headline, and message.",
         image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/201888b1-f41b-4019-aa4e-998ff49902dc.webp",
         alt: "EventEase Broadcast Announcement form filled with sample Schedule Update headline and message."
       },
       {
-        step: "17",
-        phase: "Broadcast announcements",
+        kind: "feature",
+        phase: "Additional features · Broadcast announcements",
         title: "Broadcast Sent Successfully",
         description: "Displays the new announcement in the Broadcasts list and confirms that the broadcast was sent to all attendees.",
         image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/1c17f0a7-8abc-4136-b08e-931d6e0c72ab.webp",
         alt: "EventEase Broadcasts list showing the sent Schedule Update announcement and success toast."
       },
       {
-        step: "18",
-        phase: "Settings & preferences",
+        kind: "feature",
+        phase: "Additional features · Settings & preferences",
         title: "Profile & Appearance Settings",
         description: "Shows profile, photo, and appearance preferences. Personal profile details and the profile photo are obscured for privacy.",
         image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/75ad97b6-31d4-45c7-8350-5d763c445dd6.webp",
@@ -212,8 +212,8 @@ const PROJECTS = [
         ]
       },
       {
-        step: "19",
-        phase: "Settings & preferences",
+        kind: "feature",
+        phase: "Additional features · Settings & preferences",
         title: "Notifications, Security & Account Settings",
         description: "Shows notification preferences for new registrations, check-ins, and daily summaries, along with password-reset and account controls.",
         image: "https://d2ol7oe51mr4n9.cloudfront.net/user_3KiBOabLB9dTGacQE10RUakhnAZ/943b5a61-14f9-402b-a1d0-6f0259469c52.webp",
