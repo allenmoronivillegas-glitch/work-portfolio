@@ -165,3 +165,32 @@ header nav .ui-premium-icon svg{width:15px;height:15px}
 @media(max-width:720px){section{padding:72px 0}.wrap{padding-left:21px;padding-right:21px}.hero{min-height:auto;padding:132px 0 80px}.fl{display:none}.btns{gap:10px}.btn{font-size:.81rem;padding:11px 15px}.stats{gap:10px}.stat{padding:20px 17px}.job{padding:22px}.card{padding:22px}.ct{gap:27px}.cta{padding:76px 0 84px}#premiumBackTop{right:16px;bottom:16px}}
 @media(max-width:520px){h1{font-size:clamp(2.45rem,12vw,3.6rem)}.btns .btn{width:100%;justify-content:center}.prj .prj-face{padding:20px}.hope-walkthrough-head{padding:18px!important}.walkthrough-modal-body{padding:16px!important}.project-links{grid-template-columns:1fr!important}.tool-face{padding:21px}.tool-flip-inner{min-height:230px}#toolkit .card.is-flippable{min-height:230px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.portfolio-loader{display:none!important}.tool-flip-inner{transition:none}.ripple{display:none!important}}
+
+
+/* Restored hero orbital centerpiece */
+.fl{isolation:isolate}
+.fl>span{z-index:3}
+.orbital-visual{position:absolute;inset:0;z-index:1;display:grid;place-items:center;pointer-events:none;perspective:900px}
+.orbital-aura{position:absolute;width:92%;height:92%;border-radius:50%;background:radial-gradient(circle,rgba(215,181,116,.19) 0%,rgba(178,139,78,.095) 28%,rgba(104,117,133,.055) 49%,transparent 72%);filter:blur(9px);animation:orbital-aura-pulse 6.5s ease-in-out infinite}
+.orbital-ring{position:absolute;left:50%;top:50%;border-radius:50%;border:1px solid rgba(225,194,137,.25);box-shadow:0 0 22px rgba(215,181,116,.055),inset 0 0 18px rgba(215,181,116,.035);transform-style:preserve-3d}
+.orbital-ring-a{width:95%;height:43%;transform:translate(-50%,-50%) rotate(-31deg);animation:orbital-spin-a 24s linear infinite}
+.orbital-ring-b{width:62%;height:91%;border-color:rgba(181,197,212,.19);transform:translate(-50%,-50%) rotate(37deg);animation:orbital-spin-b 29s linear infinite}
+.orbital-ring-c{width:61%;height:61%;border-style:dashed;border-color:rgba(241,215,160,.17);transform:translate(-50%,-50%) rotate(10deg);animation:orbital-spin-c 38s linear infinite}
+.orbital-core{position:relative;z-index:2;width:clamp(126px,15vw,174px);aspect-ratio:1;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;border:1px solid rgba(241,215,160,.52);background:radial-gradient(circle at 34% 23%,rgba(255,247,225,.24),transparent 27%),radial-gradient(circle at 50% 42%,rgba(215,181,116,.31),rgba(116,87,48,.24) 48%,rgba(10,13,17,.96) 76%);box-shadow:0 0 0 9px rgba(215,181,116,.035),0 0 35px rgba(215,181,116,.18),inset 0 0 28px rgba(241,215,160,.12);animation:orbital-core-float 6s ease-in-out infinite}
+.orbital-core::before{content:"";position:absolute;inset:9px;border-radius:50%;border:1px solid rgba(241,215,160,.21);box-shadow:inset 0 0 22px rgba(215,181,116,.07)}
+.orbital-core::after{content:"";position:absolute;top:15%;left:22%;width:31%;height:16%;border-radius:50%;background:rgba(255,248,228,.19);filter:blur(10px);transform:rotate(-32deg)}
+.orbital-monogram{position:relative;z-index:1;color:#f6e3bd;font:800 clamp(2rem,4vw,2.7rem)/1 var(--d);letter-spacing:-.09em;text-shadow:0 0 21px rgba(241,215,160,.3)}
+.orbital-core-caption{position:relative;z-index:1;margin-top:8px;color:rgba(241,224,190,.72);font:700 .48rem var(--b);letter-spacing:.19em}
+.orbital-node{position:absolute;z-index:2;width:10px;height:10px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff2d5,#d7b574 48%,#886437 80%);box-shadow:0 0 0 5px rgba(215,181,116,.08),0 0 18px rgba(241,215,160,.55)}
+.orbital-node-a{top:18%;left:27%;animation:orbital-node-float 5.2s ease-in-out infinite}
+.orbital-node-b{right:17%;top:48%;width:7px;height:7px;animation:orbital-node-float 6.2s ease-in-out -2s infinite}
+.orbital-node-c{left:48%;bottom:11%;width:6px;height:6px;animation:orbital-node-float 5.7s ease-in-out -3.5s infinite}
+@keyframes orbital-spin-a{from{transform:translate(-50%,-50%) rotate(-31deg)}to{transform:translate(-50%,-50%) rotate(329deg)}}
+@keyframes orbital-spin-b{from{transform:translate(-50%,-50%) rotate(37deg)}to{transform:translate(-50%,-50%) rotate(-323deg)}}
+@keyframes orbital-spin-c{from{transform:translate(-50%,-50%) rotate(10deg)}to{transform:translate(-50%,-50%) rotate(370deg)}}
+@keyframes orbital-aura-pulse{0%,100%{opacity:.68;transform:scale(.94)}50%{opacity:1;transform:scale(1.06)}}
+@keyframes orbital-core-float{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-8px) rotate(2deg)}}
+@keyframes orbital-node-float{0%,100%{transform:translateY(0) scale(.92)}50%{transform:translateY(-7px) scale(1.12)}}
+@media(max-width:1100px){.fl{right:1%;width:min(34vw,340px)}.orbital-core{width:clamp(116px,14vw,148px)}.orbital-monogram{font-size:2.2rem}}
+@media(max-width:900px){.fl{display:none}}
+@media(prefers-reduced-motion:reduce){.orbital-aura,.orbital-ring,.orbital-core,.orbital-node{animation:none!important}}
