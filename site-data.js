@@ -28,7 +28,7 @@ const PROJECTS = [
     image: "images/ebhealth-banner.webp",
     imageAlt: "eBHealth banner artwork with a desktop monitor mockup for the Barangay Health Center Management System",
     imageMode: "banner",
-    tech: ["PHP", "Apache", "Docker", "Supabase PostgreSQL", "PDO PostgreSQL"],
+    tech: ["PHP", "Apache", "Docker", "Supabase PostgreSQL", "PHP PDO"],
     status: "Deployed",
     linksDescription: "The deployed system is for administrative use. View its deployment certificate or private source repository.",
     projectLinks: [
