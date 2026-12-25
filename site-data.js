@@ -241,7 +241,7 @@ const PROJECTS = [
         phase: "Getting started",
         title: "App Launch",
         description: "Introduces HopeGive’s visual identity and its purpose as a community-focused mobile giving platform.",
-        image: "images/hopegive-walkthrough/01-app-splash.webp?v=20261224-4",
+        image: "images/hopegive-walkthrough/01-app-splash.webp?v=20261225-1",
         alt: "HopeGive mobile application splash screen with its logo and Every peso changes lives tagline."
       },
       {
@@ -249,7 +249,7 @@ const PROJECTS = [
         phase: "Getting started",
         title: "Welcome & Access Options",
         description: "Welcomes visitors and presents the main entry points: log in, create an account, or continue as a guest.",
-        image: "images/hopegive-walkthrough/02-welcome-access.webp?v=20261224-4",
+        image: "images/hopegive-walkthrough/02-welcome-access.webp?v=20261225-1",
         alt: "HopeGive welcome screen showing login, account creation, and guest access options."
       },
       {
@@ -257,15 +257,15 @@ const PROJECTS = [
         phase: "Account access",
         title: "Account Registration",
         description: "Guides new members through basic account details and the available verification choices before registration.",
-        image: "images/hopegive-walkthrough/03-account-registration.webp?v=20261224-4",
+        image: "images/hopegive-walkthrough/03-account-registration.webp?v=20261225-1",
         alt: "HopeGive account registration screen with personal detail fields and SMS or email verification options."
       },
       {
         step: "04",
         phase: "Account access",
         title: "Member Sign In",
-        description: "Provides returning members with email and password access, password recovery, and available Google or Facebook sign-in options.",
-        image: "images/hopegive-walkthrough/04-member-signin.webp?v=20261224-4",
+        description: "Provides returning members with email and password access, password recovery, and available social sign-in options.",
+        image: "images/hopegive-walkthrough/04-member-signin.webp?v=20261225-1",
         alt: "HopeGive sign-in screen showing email, masked password, password recovery, and social sign-in options."
       },
       {
@@ -273,48 +273,104 @@ const PROJECTS = [
         phase: "Account access",
         title: "Member Home Dashboard",
         description: "Gives members a quick overview of featured and recently added campaigns. The captured screen retains the app’s current empty-campaign state.",
-        image: "images/hopegive-walkthrough/05-member-dashboard.webp?v=20261224-4",
-        alt: "HopeGive member home dashboard showing the trending campaign area and recent campaign empty state, with account identifiers obscured."
+        image: "images/hopegive-walkthrough/05-member-dashboard.webp?v=20261225-1",
+        alt: "HopeGive member home dashboard showing the trending campaign area and recent campaign empty state."
       },
       {
         step: "06",
         phase: "Campaigns & community",
         title: "Campaign Feed & Post Composer",
-        description: "Organizes updates into All, Official, Community, and Live Campaigns, with a composer interface for creating community posts.",
-        image: "images/hopegive-walkthrough/06-campaign-feed.webp?v=20261224-4",
-        alt: "HopeGive campaign feed with category filters and a post composer; the account name is obscured."
+        description: "Organizes updates into campaign categories and provides a composer interface for creating community posts.",
+        image: "images/hopegive-walkthrough/06-campaign-feed.webp?v=20261225-1",
+        alt: "HopeGive campaign feed with category filters and a post composer."
       },
       {
         step: "07",
         phase: "Campaigns & community",
         title: "Community Directory",
-        description: "Shows the community directory and account roles. Names and profile images are intentionally blurred in this portfolio preview.",
-        image: "images/hopegive-walkthrough/07-community-directory.webp?v=20261224-4",
-        alt: "HopeGive community directory showing user entries and roles, with names and profile photos blurred for privacy."
+        description: "Shows the community directory and member roles. Names and profile images are intentionally blurred in this portfolio preview.",
+        image: "images/hopegive-walkthrough/07-community-directory.webp?v=20261225-1",
+        alt: "HopeGive community directory showing member entries and roles, with identifying details blurred."
       },
       {
         step: "08",
-        phase: "Donations & impact",
-        title: "Donation History",
-        description: "Provides a dedicated view for members to review their donation activity. This capture shows the empty state before donations are recorded.",
-        image: "images/hopegive-walkthrough/08-donation-history.webp?v=20261224-4",
-        alt: "HopeGive My Donations screen showing the donation history empty state."
+        phase: "Donation journey",
+        title: "Choose a Donation Amount",
+        description: "Lets members enter or select an amount for a one-time contribution before proceeding to payment.",
+        image: "images/hopegive-walkthrough/08-donation-amount-one-time.webp?v=20261225-1",
+        alt: "HopeGive one-time donation screen showing the donation amount selection step."
       },
       {
         step: "09",
-        phase: "Donations & impact",
-        title: "Payment Methods",
-        description: "Displays the payment-method selection interface, including GCash, Maya, and credit or debit card options. No payment credentials are shown.",
-        image: "images/hopegive-walkthrough/09-payment-methods.webp?v=20261224-4",
-        alt: "HopeGive payment method screen showing GCash, Maya, and card options without account credentials."
+        phase: "Donation journey",
+        title: "Select a Payment Method",
+        description: "Presents the available payment options for the selected donation.",
+        image: "images/hopegive-walkthrough/09-payment-method-selection.webp?v=20261225-1",
+        alt: "HopeGive donation checkout screen showing payment method selection."
       },
       {
         step: "10",
-        phase: "Donations & impact",
+        phase: "Donation journey",
+        title: "Review Donation",
+        description: "Summarizes the donation details so members can review their contribution before confirming.",
+        image: "images/hopegive-walkthrough/10-review-donation.webp?v=20261225-1",
+        alt: "HopeGive donation review screen showing the contribution details before confirmation."
+      },
+      {
+        step: "11",
+        phase: "Donation journey",
+        title: "Donation Processing",
+        description: "Shows the in-progress transaction state and the app’s confirmation feedback during the donation workflow.",
+        image: "images/hopegive-walkthrough/11-donation-processing.webp?v=20261225-1",
+        alt: "HopeGive donation processing screen showing transaction progress and confirmation feedback."
+      },
+      {
+        step: "12",
+        phase: "Donation journey",
+        title: "Donation Successful",
+        description: "Confirms the completed donation and displays the transaction outcome.",
+        image: "images/hopegive-walkthrough/12-donation-successful.webp?v=20261225-1",
+        alt: "HopeGive donation success screen confirming the completed contribution."
+      },
+      {
+        kind: "feature",
+        phase: "Additional features · Giving history",
+        title: "Donation History",
+        description: "Provides a dedicated view where members can review their recorded donation activity. This capture shows the empty state before donations are listed.",
+        image: "images/hopegive-walkthrough/08-donation-history.webp?v=20261225-1",
+        alt: "HopeGive My Donations screen showing the donation history empty state."
+      },
+      {
+        kind: "feature",
+        phase: "Additional features · Payment settings",
+        title: "Saved Payment Methods",
+        description: "Shows the member’s payment-method area for managing available giving options. No payment credentials are displayed.",
+        image: "images/hopegive-walkthrough/09-payment-methods.webp?v=20261225-1",
+        alt: "HopeGive payment methods screen showing the member payment-method area without exposed credentials."
+      },
+      {
+        kind: "feature",
+        phase: "Additional features · Giving history",
         title: "Impact Report",
         description: "Presents a member-facing view of giving impact and donation totals. The screenshot shows the current no-donations state.",
-        image: "images/hopegive-walkthrough/10-impact-report.webp?v=20261224-4",
+        image: "images/hopegive-walkthrough/10-impact-report.webp?v=20261225-1",
         alt: "HopeGive impact report screen showing the no-donations empty state."
+      },
+      {
+        kind: "feature",
+        phase: "Additional features · Member account",
+        title: "Member Profile",
+        description: "Displays the member profile and account information available within the app.",
+        image: "images/hopegive-walkthrough/additional-member-profile.webp?v=20261225-1",
+        alt: "HopeGive member profile screen showing the account profile and member details."
+      },
+      {
+        kind: "feature",
+        phase: "Additional features · Recurring donations",
+        title: "Monthly Donation",
+        description: "Highlights the recurring monthly giving option alongside the one-time donation flow.",
+        image: "images/hopegive-walkthrough/additional-monthly-donation.webp?v=20261225-1",
+        alt: "HopeGive monthly donation screen showing the recurring contribution option."
       }
     ]
   }
