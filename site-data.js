@@ -337,7 +337,7 @@ const PROJECTS = [
         phase: "Additional features · Giving history",
         title: "Donation History",
         description: "Provides a dedicated view where members can review their recorded donation activity. This capture shows the empty state before donations are listed.",
-        image: "images/hopegive-walkthrough/08-donation-history.webp?v=20261225-1",
+        image: "images/hopegive-walkthrough/additional-donation-history.webp?v=20261225-2",
         alt: "HopeGive My Donations screen showing the donation history empty state."
       },
       {
@@ -353,7 +353,7 @@ const PROJECTS = [
         phase: "Additional features · Giving history",
         title: "Impact Report",
         description: "Presents a member-facing view of giving impact and donation totals. The screenshot shows the current no-donations state.",
-        image: "images/hopegive-walkthrough/10-impact-report.webp?v=20261225-1",
+        image: "images/hopegive-walkthrough/additional-impact-report.webp?v=20261225-2",
         alt: "HopeGive impact report screen showing the no-donations empty state."
       },
       {
@@ -371,6 +371,30 @@ const PROJECTS = [
         description: "Highlights the recurring monthly giving option alongside the one-time donation flow.",
         image: "images/hopegive-walkthrough/additional-monthly-donation.webp?v=20261225-1",
         alt: "HopeGive monthly donation screen showing the recurring contribution option."
+      },
+      {
+        kind: "feature",
+        phase: "Additional features · AI-powered assistance",
+        title: "HopeGive Assistant",
+        description: "Shows the in-app support assistant answering a member’s question about choosing a campaign, with suggested prompts and a message composer.",
+        image: "images/hopegive-walkthrough/additional-ai-assistant.webp?v=20261225-2",
+        alt: "HopeGive Assistant chat screen answering how to choose a campaign."
+      },
+      {
+        kind: "feature",
+        phase: "Additional features · Notifications",
+        title: "Notifications",
+        description: "Displays member notifications for a successful donation and a newly added Typhoon Campaign.",
+        image: "images/hopegive-walkthrough/additional-notifications.webp?v=20261225-2",
+        alt: "HopeGive notifications screen showing donation success and a new campaign alert."
+      },
+      {
+        kind: "feature",
+        phase: "Additional features · Messaging",
+        title: "Messenger",
+        description: "Shows the messaging inbox with conversations for HopeGive Assistant, the Admin Team, and the Support Team.",
+        image: "images/hopegive-walkthrough/additional-messenger.webp?v=20261225-2",
+        alt: "HopeGive Messenger inbox listing Assistant, Admin Team, and Support Team conversations."
       }
     ]
   }
