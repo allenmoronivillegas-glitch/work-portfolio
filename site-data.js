@@ -230,11 +230,13 @@ const PROJECTS = [
     imageMode: "banner",
     tech: ["Kotlin", "Android SDK", "Firebase Authentication", "Cloud Firestore", "Firebase Realtime Database", "Push Notifications", "Cloudinary"],
     status: "Completed",
-    github: "https://github.com/allenmoronivillegas-glitch/UlamShare",
     demo: "",
     apk: "",
-    linksDescription: "HopeGive is the renamed version of the original UlamShare project. The source repository still uses its original name.",
+    linksDescription: "Explore the HopeGive project source code on GitHub.",
     walkthroughId: "hopegive-walkthrough",
+    projectLinks: [
+      { label: "GitHub Repository", url: "https://github.com/allenmoronivillegas-glitch/work-portfolio" }
+    ],
     screenshots: [
       {
         step: "01",
